@@ -3903,7 +3903,7 @@
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J2"
-			(at 0 -2.38 0)
+			(at 0 -2.96 0)
 			(layer "F.SilkS")
 			(uuid "f3a252c0-4ad0-4389-a01b-3d2908438f93")
 			(effects
@@ -3914,8 +3914,8 @@
 			)
 		)
 		(property "Value" "PWM1"
-			(at 0 7.46 0)
-			(layer "F.Fab")
+			(at 0 8.04 0)
+			(layer "F.SilkS" knockout)
 			(uuid "580c7f81-f7b4-4250-8359-e5154bd2ffbe")
 			(effects
 				(font
@@ -4155,7 +4155,7 @@
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J5"
-			(at 0 -2.38 0)
+			(at 0 -2.92 0)
 			(layer "F.SilkS")
 			(uuid "86ef8147-591d-4942-a001-8d7dda351ad7")
 			(effects
@@ -4166,8 +4166,8 @@
 			)
 		)
 		(property "Value" "PWM4"
-			(at 0 7.46 0)
-			(layer "F.Fab")
+			(at 0 8.08 0)
+			(layer "F.SilkS" knockout)
 			(uuid "1c1e7b1c-2be5-442d-8767-70a5c8866d15")
 			(effects
 				(font
@@ -4403,9 +4403,9 @@
 	(footprint "MiBeesFly:TCAN3403DRQ1(MODULE)"
 		(layer "F.Cu")
 		(uuid "a0a69b23-c157-4d14-9f5a-2f2cacbfbcc3")
-		(at 248.2 113.62)
+		(at 248 113.4)
 		(property "Reference" "U8"
-			(at 0.5 -9.4 0)
+			(at 0.5 -5.9 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "1df487b8-d16c-4b71-8284-34edb3d00fe5")
@@ -4416,10 +4416,11 @@
 				)
 			)
 		)
-		(property "Value" "~"
+		(property "Value" "TCAN3403DRQ1(MODULE)"
 			(at 0.5 -7.9 0)
 			(unlocked yes)
-			(layer "F.Fab")
+			(layer "F.SilkS")
+			(hide yes)
 			(uuid "3b446f78-52d1-4f46-a219-2e3ddd2ab98f")
 			(effects
 				(font
@@ -4506,9 +4507,9 @@
 			(uuid "f8ee4d6c-4cab-48f9-ae18-f2ae75bdd761")
 		)
 		(fp_text user "TCAN3403DRQ1(MODULE)"
-			(at 0.5 -6.4 0)
+			(at 0.8 9.88 0)
 			(unlocked yes)
-			(layer "F.Fab")
+			(layer "F.SilkS" knockout)
 			(uuid "405a0140-b276-442e-9560-73ce118e7d00")
 			(effects
 				(font
@@ -4645,7 +4646,7 @@
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J4"
-			(at 0 -2.38 0)
+			(at 0 -2.92 0)
 			(layer "F.SilkS")
 			(uuid "c1b96c0c-f5cf-4358-b243-d00509a14530")
 			(effects
@@ -4656,8 +4657,8 @@
 			)
 		)
 		(property "Value" "PWM3"
-			(at 0 7.46 0)
-			(layer "F.Fab")
+			(at 0 8.08 0)
+			(layer "F.SilkS" knockout)
 			(uuid "c3210aa7-22f2-4e3c-8dd0-a26c2ae23b1c")
 			(effects
 				(font
@@ -5411,7 +5412,7 @@
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J3"
-			(at 0 -2.38 0)
+			(at 0 -2.96 0)
 			(layer "F.SilkS")
 			(uuid "bd1527c1-4a28-4ed9-b8fc-39160e513bbd")
 			(effects
@@ -5422,8 +5423,8 @@
 			)
 		)
 		(property "Value" "PWM2"
-			(at 0 7.46 0)
-			(layer "F.Fab")
+			(at 0 8.04 0)
+			(layer "F.SilkS" knockout)
 			(uuid "64ca1375-2736-4fa1-9c68-d353f0327a0f")
 			(effects
 				(font
@@ -5663,7 +5664,7 @@
 		(descr "JST XH series connector, B4B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)")
 		(tags "connector JST XH vertical")
 		(property "Reference" "J1"
-			(at 3.75 -3.55 0)
+			(at 3.75 -4 0)
 			(layer "F.SilkS")
 			(uuid "67073856-9121-4e94-ba65-7cdc4762980b")
 			(effects
@@ -5674,8 +5675,8 @@
 			)
 		)
 		(property "Value" "3901-L0X"
-			(at 3.75 4.6 0)
-			(layer "F.Fab")
+			(at 3.75 5.5 0)
+			(layer "F.SilkS" knockout)
 			(uuid "0a8ca797-5659-415e-bf99-723a299e553b")
 			(effects
 				(font
