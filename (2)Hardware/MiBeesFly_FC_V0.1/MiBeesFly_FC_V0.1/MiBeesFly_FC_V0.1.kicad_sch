@@ -9291,7 +9291,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Wire:SolderWire-0.5sqmm_1x02_P4.8mm_D0.9mm_OD2.3mm"
+		(property "Footprint" "Connector_AMASS:AMASS_XT60-F_1x02_P7.20mm_Vertical"
 			(at 39.37 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -11569,7 +11569,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "94ecc4ed-9056-4fa3-bd92-e48ba21c6d3c")
-		(property "Reference" "D?"
+		(property "Reference" "D1"
 			(at 110.49 245.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11637,7 +11637,7 @@
 		(instances
 			(project "MiBeesFly_FC_V0.1"
 				(path "/a95594ef-a459-4238-9c33-5091279aeb56"
-					(reference "D?")
+					(reference "D1")
 					(unit 1)
 				)
 			)
