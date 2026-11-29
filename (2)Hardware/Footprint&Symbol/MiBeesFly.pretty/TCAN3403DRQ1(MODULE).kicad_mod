@@ -4,10 +4,10 @@
 	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "TCAN3403DRQ1(MODULE)"
-		(at 0 -8.475 0)
+		(at 0.5 -9.4 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "4a267640-6018-496c-843e-d35b76179037")
+		(uuid "77041833-c3ec-4ad9-b1d6-874ec0c9c55f")
 		(effects
 			(font
 				(size 1 1)
@@ -16,10 +16,10 @@
 		)
 	)
 	(property "Value" "TCAN3403DRQ1(MODULE)"
-		(at 0 -6.975 0)
+		(at 0.5 -7.9 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "f71343f4-146d-4d93-98e3-62a241225b7a")
+		(uuid "a833d49a-0551-43f2-8e67-7767ae8b5b40")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "2756961b-aeb0-4790-8c40-d7f74614557b")
+		(uuid "09f9e21f-8247-4564-8601-b7e47dfac33c")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "77fa5b4d-9f11-480e-9503-48f0afb3e9c8")
+		(uuid "e27cf728-e657-4ad0-97be-f900a58c99bd")
 		(effects
 			(font
 				(size 1 1)
@@ -55,11 +55,51 @@
 	)
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6 -4.9)
+		(end -6 8.1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d4240804-368b-45d2-8bad-dd04388a6efb")
+	)
+	(fp_line
+		(start -6 -4.9)
+		(end 7 -4.9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f322f747-f38d-4a89-94ac-a6e26cb3b269")
+	)
+	(fp_line
+		(start 7 -4.9)
+		(end 7 8.1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "689bf616-3d05-4cf5-9909-2e7ef1aa2d26")
+	)
+	(fp_line
+		(start 7 8.1)
+		(end -6 8.1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a47067a1-e88f-49df-b59b-784f18319eb4")
+	)
 	(fp_text user "TCAN3403DRQ1(MODULE)"
-		(at 0 -5.475 0)
+		(at 0.5 -6.4 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "987a0484-9ecb-4e07-aa16-35564ef0cff0")
+		(uuid "ebe1b16d-94f4-4542-a8d8-04271bbc5cd2")
 		(effects
 			(font
 				(size 1 1)
@@ -68,76 +108,76 @@
 		)
 	)
 	(pad "1" thru_hole roundrect
-		(at -4.045 -3.015)
+		(at -3.32 -2.24)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "7ae6be72-1227-4df4-bb66-c8b5508ed2cb")
+		(uuid "2193dfe8-ff8a-4523-b936-f7bb30c41374")
 	)
 	(pad "2" thru_hole roundrect
-		(at -4.045 -0.475)
+		(at -3.32 0.3)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "0e644f5a-c2c3-4bee-b7df-2e85ba8279f7")
+		(uuid "0da5131f-382a-45a1-b733-437c6f6506a2")
 	)
 	(pad "3" thru_hole roundrect
-		(at -4.045 2.065)
+		(at -3.32 2.84)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "d461b332-227e-49c8-b19a-545405021d7d")
+		(uuid "a6f80fdb-f03e-47bb-8a0e-9ef9553a27dd")
 	)
 	(pad "4" thru_hole roundrect
-		(at -4.045 4.605)
+		(at -3.32 5.38)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "1761a8f6-5ab3-449d-a3e0-5be2f1ba2610")
+		(uuid "2c432a37-3b7c-4732-9c72-5ee39f359a3c")
 	)
 	(pad "5" thru_hole roundrect
-		(at 3.575 4.605)
+		(at 4.3 5.38)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "d36256ae-6931-4c76-8d93-5c382fe808f1")
+		(uuid "9833d7bd-90a7-43d3-a0ba-e412229fcfa2")
 	)
 	(pad "6" thru_hole roundrect
-		(at 3.575 2.065)
+		(at 4.3 2.84)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "41cc4794-1219-49a7-9335-6e3aafd73bc7")
+		(uuid "05092287-0e63-431d-ad78-ebebeeae13f4")
 	)
 	(pad "7" thru_hole roundrect
-		(at 3.575 -0.475)
+		(at 4.3 0.3)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "be18dcac-535c-453e-ac12-ccdbb8af20a9")
+		(uuid "16f5c91d-2e29-4c1a-b518-867262d5442a")
 	)
 	(pad "8" thru_hole roundrect
-		(at 3.575 -3.015)
+		(at 4.3 -2.24)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "3b3a8274-7c27-445a-bfe1-72e47f498394")
+		(uuid "51c1cd17-d9c4-4961-8b99-e58e44065871")
 	)
 	(embedded_fonts no)
 	(model "${KICAD10_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-8_W7.62mm.step"
@@ -154,7 +194,7 @@
 	)
 	(model "C:/Users/hanan/Documents/GitHub/MiBeesFly/(2)Hardware/Footprint&Symbol/STEP/SOIC8_to_DIP8.step"
 		(offset
-			(xyz -4 3 0)
+			(xyz -3.3 2.3 0)
 		)
 		(scale
 			(xyz 1 1 1)

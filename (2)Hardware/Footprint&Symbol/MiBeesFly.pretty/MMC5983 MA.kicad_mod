@@ -4,10 +4,10 @@
 	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "MMC5983 MA"
-		(at 0.525 -1.225 0)
+		(at 1.1 -0.7 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "9491b504-d33f-4f10-a373-de96889a59b3")
+		(uuid "06e8b527-11b1-407a-afb0-5ef7e297a8f0")
 		(effects
 			(font
 				(size 1 1)
@@ -16,10 +16,10 @@
 		)
 	)
 	(property "Value" "MMC5983 MA"
-		(at 0.525 0.275 0)
+		(at 1.1 0.8 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "97a2117a-1029-49cc-8feb-948b26374b6d")
+		(uuid "6fcf1959-0cf9-498b-b1ea-cd1eadc5343c")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "308a808d-384b-434b-acbd-f7bc1b1cfb40")
+		(uuid "2ac7fdfd-4e80-492d-8f6b-c2383174b6d7")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e5b715df-3a71-436c-90c3-99afaac06fa8")
+		(uuid "9cdf1cf5-e417-425c-b5b3-25963820b8dd")
 		(effects
 			(font
 				(size 1 1)
@@ -55,11 +55,51 @@
 	)
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -8 -5.2)
+		(end -8 5.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ea11ccae-c009-42ae-adcd-ddd35906d694")
+	)
+	(fp_line
+		(start -8 -5.2)
+		(end 8 -5.2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "73f5f9a6-ecdf-407d-a675-326708f1f895")
+	)
+	(fp_line
+		(start 8 -5.2)
+		(end 8 5.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3113ffd7-2af8-4851-a372-fee297f28db1")
+	)
+	(fp_line
+		(start 8 5.8)
+		(end -8 5.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "53262a17-ef10-4d66-b6ea-25de9ffd05fa")
+	)
 	(fp_text user "MMC5983 MA"
-		(at 0.525 1.775 0)
+		(at 1.1 2.3 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "e982a81d-31ea-465b-8cbe-7b025622a8e0")
+		(uuid "54eab397-11e9-4ff7-9e6e-5e2e80ec51ac")
 		(effects
 			(font
 				(size 1 1)
@@ -68,42 +108,42 @@
 		)
 	)
 	(pad "1" thru_hole roundrect
-		(at -6.3 -3.82)
+		(at -5.725 -3.295)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "62f8d7f5-c892-4e55-89c1-e08c10b7c75c")
+		(uuid "41ad9255-b996-4e5a-a2ad-6d2f06684c82")
 	)
 	(pad "2" thru_hole circle
-		(at -6.3 -1.28)
+		(at -5.725 -0.755)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "08b10ad6-13e0-4c01-9c4e-ea67cb219bd8")
+		(uuid "ecd507ba-41d2-4d8e-a8d4-a66aa36975af")
 	)
 	(pad "3" thru_hole circle
-		(at -6.3 1.26)
+		(at -5.725 1.785)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "77c0007f-19fa-4d0c-b890-e59b93d5ae8e")
+		(uuid "2c3f819b-6f95-4058-af22-aa0db4834145")
 	)
 	(pad "4" thru_hole circle
-		(at -6.3 3.8)
+		(at -5.725 4.325)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "1953ef07-34d8-45c7-9aaa-eb3bad4df4ad")
+		(uuid "d8b87eb7-4ed8-4e7c-85a7-1b1ef13a7da0")
 	)
 	(embedded_fonts no)
 	(model "C:/Users/hanan/Documents/GitHub/MiBeesFly/(2)Hardware/Footprint&Symbol/STEP/MMC5983MA-Breakout-15x10.step"
 		(offset
-			(xyz -6.4 3.8 0.5)
+			(xyz -5.6 3.3 0.5)
 		)
 		(scale
 			(xyz 1 1 1)
