@@ -90,7 +90,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "0a0a0f82-5e4c-4f34-8275-3e475ef2f207")
-		(at 129 134.42)
+		(at 428.5 147.32)
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J7"
@@ -342,7 +342,7 @@
 	(footprint "Capacitor_THT:C_Rect_L13.0mm_W6.0mm_P10.00mm_FKS3_FKP3_MKS4"
 		(layer "F.Cu")
 		(uuid "12e62464-bdeb-4bed-b019-029824484cf0")
-		(at 135 108.5)
+		(at 434.5 121.4)
 		(descr "C, Rect series, Radial, pin pitch=10.00mm, length*width=13*6mm^2, Capacitor, http://www.wima.com/EN/WIMA_FKS_3.pdf, http://www.wima.com/EN/WIMA_MKS_4.pdf")
 		(tags "C Rect series Radial pin pitch 10.00mm length 13mm width 6mm Capacitor")
 		(property "Reference" "C1"
@@ -522,7 +522,7 @@
 	(footprint "Module:ST_Morpho_Connector_144_STLink"
 		(layer "F.Cu")
 		(uuid "150c5846-80e3-4ca2-bd22-8d25b903123a")
-		(at 45.275 73.765)
+		(at 344.775 86.665)
 		(descr "ST Morpho Connector 144 With STLink")
 		(tags "ST Morpho Connector 144 STLink")
 		(property "Reference" "U1"
@@ -1205,7 +1205,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PC12-Pad3)")
 			(pinfunction "PC12_3")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "53818552-ed11-498d-aeab-7a1024ea35a6")
 		)
 		(pad "4" thru_hole circle
@@ -1216,7 +1216,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PD2-Pad4)")
 			(pinfunction "PD2_4")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "6d1b335c-4d9a-450d-9c7a-5c057e6b6afb")
 		)
 		(pad "5" thru_hole circle
@@ -1227,7 +1227,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-VDD-Pad5)")
 			(pinfunction "VDD_5")
-			(pintype "power_in")
+			(pintype "power_in+no_connect")
 			(uuid "3971bfca-858c-4e77-9ad7-7d92923800fd")
 		)
 		(pad "6" thru_hole circle
@@ -1236,7 +1236,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(U1-E5V-Pad6)")
+			(net "+5V")
 			(pinfunction "E5V_6")
 			(pintype "power_in")
 			(uuid "4ca8734c-c282-41ac-9c7f-6bc453724e81")
@@ -1249,7 +1249,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-~{BOOT0}-Pad7)")
 			(pinfunction "~{BOOT0}_7")
-			(pintype "input")
+			(pintype "input+no_connect")
 			(uuid "9f9c0b3b-3204-4ee5-be95-1208cd071470")
 		)
 		(pad "8" thru_hole circle
@@ -1271,7 +1271,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PF6-Pad9)")
 			(pinfunction "PF6_9")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "5b7e27a0-f09f-4d72-80ef-53765e5fbdd4")
 		)
 		(pad "10" thru_hole circle
@@ -1304,7 +1304,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-IOREF-Pad12)")
 			(pinfunction "IOREF_12")
-			(pintype "power_in")
+			(pintype "power_in+no_connect")
 			(uuid "24e29ca5-0831-46fb-bbd4-31b6bef7553c")
 		)
 		(pad "13" thru_hole circle
@@ -1315,7 +1315,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-TMS{slash}PA13-Pad13)")
 			(pinfunction "TMS/PA13_13")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "cd3509e4-0917-44b2-b0f5-17099d7e37de")
 		)
 		(pad "14" thru_hole circle
@@ -1326,7 +1326,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-~{RST}-Pad14)")
 			(pinfunction "~{RST}_14")
-			(pintype "input")
+			(pintype "input+no_connect")
 			(uuid "45c74338-ce41-4417-853f-14b1fee24123")
 		)
 		(pad "15" thru_hole circle
@@ -1337,7 +1337,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-TCK{slash}PA14-Pad15)")
 			(pinfunction "TCK/PA14_15")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "415beb00-bbab-4c14-8f0f-176c75674cff")
 		)
 		(pad "16" thru_hole circle
@@ -1346,7 +1346,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(U1-+3V3-Pad16)")
+			(net "+3.3V")
 			(pinfunction "+3V3_16")
 			(pintype "power_in")
 			(uuid "b8311b79-53d6-4d6a-975d-deaaea6d6e12")
@@ -1359,7 +1359,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PA15-Pad17)")
 			(pinfunction "PA15_17")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "3b006fb6-e768-474d-a014-097893ffc88e")
 		)
 		(pad "18" thru_hole circle
@@ -1370,7 +1370,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-+5V-Pad18)")
 			(pinfunction "+5V_18")
-			(pintype "power_in")
+			(pintype "power_in+no_connect")
 			(uuid "c8178d41-8f28-4bac-b7e4-5060c918d62f")
 		)
 		(pad "19" thru_hole circle
@@ -1403,7 +1403,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-LD2{slash}PB7-Pad21)")
 			(pinfunction "LD2/PB7_21")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "13a316af-d675-46b3-b501-b2b7b8f1f982")
 		)
 		(pad "22" thru_hole circle
@@ -1425,7 +1425,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-BT{slash}PC13-Pad23)")
 			(pinfunction "BT/PC13_23")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "793f17df-11f8-4106-9f79-37b579f1bf38")
 		)
 		(pad "24" thru_hole circle
@@ -1436,7 +1436,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-VIN-Pad24)")
 			(pinfunction "VIN_24")
-			(pintype "power_in")
+			(pintype "power_in+no_connect")
 			(uuid "26e7be07-8291-49cd-bd0e-5db6a9414d37")
 		)
 		(pad "25" thru_hole circle
@@ -1447,7 +1447,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-RTC_CRYSTAL{slash}PC14-Pad25)")
 			(pinfunction "RTC_CRYSTAL/PC14_25")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "fc09b2e0-d461-4af4-98f9-e226fdf76e7e")
 		)
 		(pad "26" thru_hole circle
@@ -1469,7 +1469,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-RTC_CRYSTAL{slash}PC15-Pad27)")
 			(pinfunction "RTC_CRYSTAL/PC15_27")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "2df6cbdf-7422-4584-ad0a-803b7aa3deee")
 		)
 		(pad "28" thru_hole circle
@@ -1478,7 +1478,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/PWM4")
+			(net "/ESC4")
 			(pinfunction "PA0_28")
 			(pintype "bidirectional")
 			(uuid "dc1dbcaf-c584-42ff-a9d7-b7b902318d53")
@@ -1491,7 +1491,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PH0-Pad29)")
 			(pinfunction "PH0_29")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "aacea829-7e8e-4430-b758-c7e3b396f07c")
 		)
 		(pad "30" thru_hole circle
@@ -1500,9 +1500,9 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/PWM1")
+			(net "unconnected-(U1-ETH_REF_CLK{slash}PA1-Pad30)")
 			(pinfunction "ETH_REF_CLK/PA1_30")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "016508d9-6a0a-4286-b29a-06e2f6f7cd77")
 		)
 		(pad "31" thru_hole circle
@@ -1513,7 +1513,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PH1-Pad31)")
 			(pinfunction "PH1_31")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "427b9580-375f-4380-ba42-ff07d44598bb")
 		)
 		(pad "32" thru_hole circle
@@ -1524,7 +1524,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PA4-Pad32)")
 			(pinfunction "PA4_32")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "083323d6-19e3-4690-8b9a-deb0b142b2e6")
 		)
 		(pad "33" thru_hole circle
@@ -1535,7 +1535,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-VBAT-Pad33)")
 			(pinfunction "VBAT_33")
-			(pintype "power_in")
+			(pintype "power_in+no_connect")
 			(uuid "09e30f74-aa0d-4ff0-8a8e-b4fd294bd6ad")
 		)
 		(pad "34" thru_hole circle
@@ -1546,7 +1546,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PB0-Pad34)")
 			(pinfunction "PB0_34")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "0540472d-b650-4251-8827-2ce08b43f9a3")
 		)
 		(pad "35" thru_hole circle
@@ -1568,7 +1568,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-ETH_MDC{slash}PC1-Pad36)")
 			(pinfunction "ETH_MDC/PC1_36")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "22df6d43-7338-4ac4-9a31-bfad9e1885f6")
 		)
 		(pad "37" thru_hole circle
@@ -1579,7 +1579,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PC3-Pad37)")
 			(pinfunction "PC3_37")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "3e78cc49-934f-4f18-97ac-3bf144836906")
 		)
 		(pad "38" thru_hole circle
@@ -1590,7 +1590,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PC0-Pad38)")
 			(pinfunction "PC0_38")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "c2bb7eea-c7cb-4389-a556-6cd6a8429519")
 		)
 		(pad "39" thru_hole circle
@@ -1601,7 +1601,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PD4-Pad39)")
 			(pinfunction "PD4_39")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "e1a1c5f9-7eb8-4335-b840-712956027630")
 		)
 		(pad "40" thru_hole circle
@@ -1612,7 +1612,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PD3-Pad40)")
 			(pinfunction "PD3_40")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "376edb54-dd07-47aa-89c0-67aa89affa22")
 		)
 		(pad "41" thru_hole circle
@@ -1623,7 +1623,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PD5-Pad41)")
 			(pinfunction "PD5_41")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "baf3f321-8e84-4000-8bc7-2c429da4c0e0")
 		)
 		(pad "42" thru_hole circle
@@ -1634,7 +1634,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PG2-Pad42)")
 			(pinfunction "PG2_42")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "1363f5af-5240-416e-ae5b-1b84c4543b21")
 		)
 		(pad "43" thru_hole circle
@@ -1645,7 +1645,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PD6-Pad43)")
 			(pinfunction "PD6_43")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "4c1358be-f1d0-4f42-9f75-99a81d618867")
 		)
 		(pad "44" thru_hole circle
@@ -1656,7 +1656,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PG3-Pad44)")
 			(pinfunction "PG3_44")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "7525db46-1057-490c-8a1f-019d40b1f75d")
 		)
 		(pad "45" thru_hole circle
@@ -1667,7 +1667,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PD7-Pad45)")
 			(pinfunction "PD7_45")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "591329df-57cc-423d-ac38-67128bf7581c")
 		)
 		(pad "46" thru_hole circle
@@ -1689,7 +1689,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PE3-Pad47)")
 			(pinfunction "PE3_47")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "44fa745f-6208-4138-b315-99a5f0729eb7")
 		)
 		(pad "48" thru_hole circle
@@ -1744,7 +1744,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PF2-Pad52)")
 			(pinfunction "PF2_52")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "8a0c0247-29a8-4ef9-b2d4-137d34bbd043")
 		)
 		(pad "53" thru_hole circle
@@ -1766,7 +1766,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PF8-Pad54)")
 			(pinfunction "PF8_54")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "06a2bae8-78b3-4ea5-b528-d8a053b7f554")
 		)
 		(pad "55" thru_hole circle
@@ -1788,7 +1788,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PF9-Pad56)")
 			(pinfunction "PF9_56")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "28da9f07-269f-4fe5-bd2c-4e8f4cba437a")
 		)
 		(pad "57" thru_hole circle
@@ -1799,7 +1799,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PD0-Pad57)")
 			(pinfunction "PD0_57")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "2859b767-301e-4ca3-a65e-e7250e7b0b08")
 		)
 		(pad "58" thru_hole circle
@@ -1810,7 +1810,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PG1-Pad58)")
 			(pinfunction "PG1_58")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "d1f16d21-d65a-4a57-9b47-7f75cdd5c507")
 		)
 		(pad "59" thru_hole circle
@@ -1821,7 +1821,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PG0-Pad59)")
 			(pinfunction "PG0_59")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "bdbf9e64-6a3f-41a4-8b28-38295277ab01")
 		)
 		(pad "60" thru_hole circle
@@ -1843,7 +1843,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PE1-Pad61)")
 			(pinfunction "PE1_61")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "7ac405a4-e120-4c38-8fc2-b26d0edfeaf0")
 		)
 		(pad "62" thru_hole circle
@@ -1865,7 +1865,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PG9-Pad63)")
 			(pinfunction "PG9_63")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "5e863e0e-8f6b-43e3-81c1-37376f786551")
 		)
 		(pad "64" thru_hole circle
@@ -1876,7 +1876,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PG15-Pad64)")
 			(pinfunction "PG15_64")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "6b113546-8d46-4495-93e3-5b0765b12a44")
 		)
 		(pad "65" thru_hole circle
@@ -1887,7 +1887,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PG12-Pad65)")
 			(pinfunction "PG12_65")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "0fb7696d-6eb4-46ac-9735-aac75c59b321")
 		)
 		(pad "66" thru_hole circle
@@ -1898,7 +1898,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PG10-Pad66)")
 			(pinfunction "PG10_66")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "f576d9de-911d-4096-8e0c-cc05825706bc")
 		)
 		(pad "67" thru_hole circle
@@ -1920,7 +1920,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PG13{slash}ETH_TXD0-Pad68)")
 			(pinfunction "PG13/ETH_TXD0_68")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "a0bfc380-84f1-43d4-9bdc-7dd704bdb9ad")
 		)
 		(pad "69" thru_hole circle
@@ -1931,7 +1931,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-STLINK_RX{slash}PD9-Pad69)")
 			(pinfunction "STLINK_RX/PD9_69")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "3ed5c895-9691-4f3a-bd79-4616056b9b2e")
 		)
 		(pad "70" thru_hole circle
@@ -1942,7 +1942,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PG11{slash}ETH_TX_EN-Pad70)")
 			(pinfunction "PG11/ETH_TX_EN_70")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "232c86bf-ad2a-4093-ab72-71e71c8bd60e")
 		)
 		(pad "71" thru_hole circle
@@ -1975,7 +1975,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PC9-Pad73)")
 			(pinfunction "PC9_73")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "77d06199-0ea0-4d71-a486-244825c8fa50")
 		)
 		(pad "74" thru_hole circle
@@ -1986,7 +1986,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PC8-Pad74)")
 			(pinfunction "PC8_74")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "329a0989-24b1-4868-9a5b-2345682b8aa0")
 		)
 		(pad "75" thru_hole circle
@@ -2006,7 +2006,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/PWM2")
+			(net "/ESC2")
 			(pinfunction "PC6_76")
 			(pintype "bidirectional")
 			(uuid "ee171fad-4282-4eab-b900-618c3872eca9")
@@ -2030,7 +2030,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-ETH_RXD1{slash}PC5-Pad78)")
 			(pinfunction "ETH_RXD1/PC5_78")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "8a112be3-c437-4282-9981-6638b7a431a7")
 		)
 		(pad "79" thru_hole circle
@@ -2052,7 +2052,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-U5V-Pad80)")
 			(pinfunction "U5V_80")
-			(pintype "power_in")
+			(pintype "power_in+no_connect")
 			(uuid "2eeb455e-daaf-48b0-8b21-252aef6aaffb")
 		)
 		(pad "81" thru_hole circle
@@ -2074,7 +2074,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-STLINK_TX{slash}PD8-Pad82)")
 			(pinfunction "STLINK_TX/PD8_82")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "c6a330c8-8956-4a7a-ad14-7bdbfa8efdb6")
 		)
 		(pad "83" thru_hole circle
@@ -2096,7 +2096,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-USB_DP{slash}PA12-Pad84)")
 			(pinfunction "USB_DP/PA12_84")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "099159ec-8f1a-4e5d-8663-09ecf2d14fa1")
 		)
 		(pad "85" thru_hole circle
@@ -2118,7 +2118,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-USB_DM{slash}PA11-Pad86)")
 			(pinfunction "USB_DM/PA11_86")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "cd012be3-7987-4d26-949e-13d7f5befbf2")
 		)
 		(pad "87" thru_hole circle
@@ -2160,7 +2160,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "unconnected-(U1-PB11-Pad90)")
+			(net "/ESC1")
 			(pinfunction "PB11_90")
 			(pintype "bidirectional")
 			(uuid "7a647218-fadc-45ef-903c-a186c824aaa3")
@@ -2173,7 +2173,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PC7-Pad91)")
 			(pinfunction "PC7_91")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "9c574db3-6df6-4480-bc9a-bdc656091899")
 		)
 		(pad "92" thru_hole circle
@@ -2195,7 +2195,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-USB_VBUS{slash}PA9-Pad93)")
 			(pinfunction "USB_VBUS/PA9_93")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "d8b13b5c-3e30-4d3b-bf26-ec16f71d456c")
 		)
 		(pad "94" thru_hole circle
@@ -2206,7 +2206,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PB2-Pad94)")
 			(pinfunction "PB2_94")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "6948ae0a-4a76-49d1-b5d3-ee1919d630f4")
 		)
 		(pad "95" thru_hole circle
@@ -2217,7 +2217,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-USB_SOF{slash}PA8-Pad95)")
 			(pinfunction "USB_SOF/PA8_95")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "9868c007-bbf1-4c6e-b78d-053f2b6a652b")
 		)
 		(pad "96" thru_hole circle
@@ -2261,7 +2261,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PB4-Pad99)")
 			(pinfunction "PB4_99")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "cbb1f90b-49bd-42a5-b09e-242809d7fdb9")
 		)
 		(pad "100" thru_hole circle
@@ -2272,7 +2272,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-LD3{slash}PB14-Pad100)")
 			(pinfunction "LD3/PB14_100")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "63ea65c0-3093-458f-bc94-62e764abb931")
 		)
 		(pad "101" thru_hole circle
@@ -2283,7 +2283,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PB5-Pad101)")
 			(pinfunction "PB5_101")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "88b9b9a5-5c04-429b-b774-488e49a51ea4")
 		)
 		(pad "102" thru_hole circle
@@ -2327,7 +2327,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-USB_ID{slash}PA10-Pad105)")
 			(pinfunction "USB_ID/PA10_105")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "6843e298-832b-47b0-9528-87aad74e1ffd")
 		)
 		(pad "106" thru_hole circle
@@ -2338,7 +2338,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-ETH_RXD0{slash}PC4-Pad106)")
 			(pinfunction "ETH_RXD0/PC4_106")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "8a90e11c-40e2-482d-a4c3-d205b124162d")
 		)
 		(pad "107" thru_hole circle
@@ -2349,7 +2349,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-ETH_MDIO{slash}PA2-Pad107)")
 			(pinfunction "ETH_MDIO/PA2_107")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "90724c87-7273-4f99-9e90-48ab4f7477bb")
 		)
 		(pad "108" thru_hole circle
@@ -2360,7 +2360,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PF5-Pad108)")
 			(pinfunction "PF5_108")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "0f3ac804-bd43-428d-b079-dad1249bca85")
 		)
 		(pad "109" thru_hole circle
@@ -2371,7 +2371,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PA3-Pad109)")
 			(pinfunction "PA3_109")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "daeb0462-262e-4fab-b9fb-a304fadef884")
 		)
 		(pad "110" thru_hole circle
@@ -2382,7 +2382,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PF4-Pad110)")
 			(pinfunction "PF4_110")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "d6d2e633-6645-40da-8e98-47bdabd6b621")
 		)
 		(pad "111" thru_hole circle
@@ -2404,7 +2404,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PE8-Pad112)")
 			(pinfunction "PE8_112")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "25da571c-a2ea-4f82-95fe-973cabc7ecab")
 		)
 		(pad "113" thru_hole circle
@@ -2415,7 +2415,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PD13-Pad113)")
 			(pinfunction "PD13_113")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "17daf192-ae11-42e8-975f-914a5de54def")
 		)
 		(pad "114" thru_hole circle
@@ -2426,7 +2426,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PF10-Pad114)")
 			(pinfunction "PF10_114")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "1b3fdc93-3827-49ca-b4e8-99d8695c4763")
 		)
 		(pad "115" thru_hole circle
@@ -2435,7 +2435,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/PWM3")
+			(net "/ESC3")
 			(pinfunction "PD12_115")
 			(pintype "bidirectional")
 			(uuid "b4262424-f77d-46d1-afcc-b9dbd1d90f4d")
@@ -2448,7 +2448,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PE7-Pad116)")
 			(pinfunction "PE7_116")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "6fbdde8a-2a62-4988-b4d2-bf8659b84137")
 		)
 		(pad "117" thru_hole circle
@@ -2459,7 +2459,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PD11-Pad117)")
 			(pinfunction "PD11_117")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "9dfd1e9e-3db7-48fc-a733-9b17c9104e13")
 		)
 		(pad "118" thru_hole circle
@@ -2481,7 +2481,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PE10-Pad119)")
 			(pinfunction "PE10_119")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "711bfc67-d290-4f2d-b89d-211542439c9b")
 		)
 		(pad "120" thru_hole circle
@@ -2492,7 +2492,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PD15-Pad120)")
 			(pinfunction "PD15_120")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "a84019d9-afa2-4a25-aca6-c9f6e93a33c2")
 		)
 		(pad "121" thru_hole circle
@@ -2503,7 +2503,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PE12-Pad121)")
 			(pinfunction "PE12_121")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "fc139a8f-9406-4b87-af0c-d5602b5bde59")
 		)
 		(pad "122" thru_hole circle
@@ -2514,7 +2514,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PF14-Pad122)")
 			(pinfunction "PF14_122")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "4ba36aaf-99d1-49db-b44b-dc1536a25ff9")
 		)
 		(pad "123" thru_hole circle
@@ -2525,7 +2525,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PE14-Pad123)")
 			(pinfunction "PE14_123")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "d88fafe4-c9a7-444f-843a-0dc4cc79cd0d")
 		)
 		(pad "124" thru_hole circle
@@ -2536,7 +2536,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PE9-Pad124)")
 			(pinfunction "PE9_124")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "159d8d15-de63-4e33-8078-9c831474ce18")
 		)
 		(pad "125" thru_hole circle
@@ -2547,7 +2547,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PE15-Pad125)")
 			(pinfunction "PE15_125")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "ab34b70c-28ec-4dc9-abab-79c877178d15")
 		)
 		(pad "126" thru_hole circle
@@ -2569,7 +2569,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PE13-Pad127)")
 			(pinfunction "PE13_127")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "c84f84aa-a2a7-479e-ae25-2ae2f96d7bba")
 		)
 		(pad "128" thru_hole circle
@@ -2580,7 +2580,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PE11-Pad128)")
 			(pinfunction "PE11_128")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "8201955e-0da8-44c8-92e2-7a49130da33c")
 		)
 		(pad "129" thru_hole circle
@@ -2591,7 +2591,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PF13-Pad129)")
 			(pinfunction "PF13_129")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "7739d039-f8af-403c-9cec-231699e1aedf")
 		)
 		(pad "130" thru_hole circle
@@ -2613,7 +2613,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PF12-Pad131)")
 			(pinfunction "PF12_131")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "96b2e740-4c36-418e-bf29-0b593c52eed3")
 		)
 		(pad "132" thru_hole circle
@@ -2624,7 +2624,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PF15-Pad132)")
 			(pinfunction "PF15_132")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "4107dd98-161b-42fa-8588-ecf3a610cb13")
 		)
 		(pad "133" thru_hole circle
@@ -2635,7 +2635,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PG14-Pad133)")
 			(pinfunction "PG14_133")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "fd3a877c-1d90-4057-a409-a904df86bab9")
 		)
 		(pad "134" thru_hole circle
@@ -2646,7 +2646,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PF11-Pad134)")
 			(pinfunction "PF11_134")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "ce37d041-b9b6-4d93-9dc3-626ebf8fec3a")
 		)
 		(pad "135" thru_hole circle
@@ -2668,7 +2668,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PE0-Pad136)")
 			(pinfunction "PE0_136")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "0afec91d-016d-4b31-85fa-b3e64f30b646")
 		)
 		(pad "137" thru_hole circle
@@ -2679,7 +2679,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PD10-Pad137)")
 			(pinfunction "PD10_137")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "35a122d0-b797-4427-bec2-74f2335553a7")
 		)
 		(pad "138" thru_hole circle
@@ -2690,7 +2690,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PG8-Pad138)")
 			(pinfunction "PG8_138")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "896ca8f6-cdf4-430c-9345-448fd24aaa66")
 		)
 		(pad "139" thru_hole circle
@@ -2701,7 +2701,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PG7{slash}USB_GPIO_IN-Pad139)")
 			(pinfunction "PG7/USB_GPIO_IN_139")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "c2dcb0a6-81c0-48e2-bd7b-6e686472bd10")
 		)
 		(pad "140" thru_hole circle
@@ -2712,7 +2712,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PG5-Pad140)")
 			(pinfunction "PG5_140")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "7562a7fd-96f3-4ce1-8150-5f463ecd330f")
 		)
 		(pad "141" thru_hole circle
@@ -2723,7 +2723,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PG4-Pad141)")
 			(pinfunction "PG4_141")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "0552b611-eb68-48e6-8c7a-1d979f0c8998")
 		)
 		(pad "142" thru_hole circle
@@ -2734,7 +2734,7 @@
 			(remove_unused_layers no)
 			(net "unconnected-(U1-PG6{slash}USB_GPIO_OUT-Pad142)")
 			(pinfunction "PG6/USB_GPIO_OUT_142")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "cc775abd-691f-43de-a3b6-b069e1c313c9")
 		)
 		(pad "143" thru_hole circle
@@ -2807,7 +2807,7 @@
 	(footprint "Connector_AMASS:AMASS_XT60-F_1x02_P7.20mm_Vertical"
 		(layer "F.Cu")
 		(uuid "2c137d6a-d485-4145-aac7-bdae2dac2262")
-		(at 22 53.4 -90)
+		(at 321.5 66.3 -90)
 		(descr "AMASS female XT60, through hole, vertical, https://www.tme.eu/Document/2d152ced3b7a446066e6c419d84bb460/XT60%20SPEC.pdf")
 		(tags "XT60 female vertical")
 		(property "Reference" "J9"
@@ -3100,7 +3100,7 @@
 	(footprint "MiBeesFly:BMP390"
 		(layer "F.Cu")
 		(uuid "358f4cb8-9821-451c-a107-96b0b35bc5ad")
-		(at 244 136.46)
+		(at 543.5 149.36)
 		(property "Reference" "U5"
 			(at 6.375 3.96 0)
 			(unlocked yes)
@@ -3326,7 +3326,7 @@
 	(footprint "MiBeesFly:SDCArdInterfaceModule(Jaycar)"
 		(layer "F.Cu")
 		(uuid "5c8cc0cd-4525-49cc-9a4f-03c7fea032ae")
-		(at 126.037 32.872)
+		(at 425.537 45.772)
 		(property "Reference" "U7"
 			(at 15.87 4.58 0)
 			(unlocked yes)
@@ -3650,7 +3650,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "70783be5-1421-4c63-98a0-b3dd627a01f5")
-		(at 134.475 123.625)
+		(at 433.975 136.525)
 		(descr "Resistor, Axial_DIN0204 series, Axial, Horizontal, pin pitch=7.62mm, 0.167W, length*diameter=3.6*1.6mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0204 series Axial Horizontal pin pitch 7.62mm 0.167W length 3.6mm diameter 1.6mm")
 		(property "Reference" "R1"
@@ -3841,7 +3841,7 @@
 	(footprint "MiBeesFly:MMC5983 MA"
 		(layer "F.Cu")
 		(uuid "712a46cd-9228-425f-b399-f22ead80c01c")
-		(at 232.5 59.5)
+		(at 532 72.4)
 		(property "Reference" "U3"
 			(at 1.1 -0.7 0)
 			(unlocked yes)
@@ -4016,7 +4016,7 @@
 	(footprint "MiBeesFly:BE-882i"
 		(layer "F.Cu")
 		(uuid "871a6b3f-898a-45a8-baa9-a9320e7d5701")
-		(at 198 131.5)
+		(at 497.5 144.4)
 		(property "Reference" "U2"
 			(at 0 -0.5 0)
 			(unlocked yes)
@@ -4385,7 +4385,7 @@
 	(footprint "Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2"
 		(layer "F.Cu")
 		(uuid "8980684d-6deb-4ac5-a2d5-549c37505225")
-		(at 157.5 129.425)
+		(at 457 142.325)
 		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7.2*4.5mm^2, Capacitor, http://www.wima.com/EN/WIMA_FKS_2.pdf")
 		(tags "C Rect series Radial pin pitch 5.00mm length 7.2mm width 4.5mm Capacitor")
 		(property "Reference" "C2"
@@ -4565,7 +4565,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "9191f6b6-b2c8-4dda-ba9f-386f1a7f8f7d")
-		(at 259.5 85.46)
+		(at 559 98.36)
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J2"
@@ -4796,7 +4796,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/PWM1")
+			(net "/ESC1")
 			(pinfunction "Pin_3_3")
 			(pintype "passive")
 			(uuid "0286020e-be0a-40e8-9eae-59b033c818d4")
@@ -4817,7 +4817,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "93e715a0-698a-452e-a182-0009f5521812")
-		(at 274.5 69.42)
+		(at 574 82.32)
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J5"
@@ -5048,7 +5048,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/PWM4")
+			(net "/ESC4")
 			(pinfunction "Pin_3_3")
 			(pintype "passive")
 			(uuid "6c72c754-a817-48d9-a8a6-cd961c50721c")
@@ -5069,7 +5069,7 @@
 	(footprint "MiBeesFly:TCAN3403DRQ1(MODULE)"
 		(layer "F.Cu")
 		(uuid "a0a69b23-c157-4d14-9f5a-2f2cacbfbcc3")
-		(at 248 113.4)
+		(at 547.5 126.3)
 		(property "Reference" "U8"
 			(at 0.5 -5.9 0)
 			(unlocked yes)
@@ -5308,7 +5308,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "ae8d92b5-d291-4a09-a70f-566027a35d05")
-		(at 268 74.42)
+		(at 567.5 87.32)
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J4"
@@ -5539,7 +5539,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/PWM3")
+			(net "/ESC3")
 			(pinfunction "Pin_3_3")
 			(pintype "passive")
 			(uuid "7cc3a40b-d6a2-478a-a9d3-8967d8372739")
@@ -5560,7 +5560,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-323_SC-70"
 		(layer "F.Cu")
 		(uuid "b60631b2-6873-42b2-9986-5b917be546d7")
-		(at 161.5 120.5)
+		(at 459.5 132)
 		(descr "SOT, 3 Pin (https://home.jeita.or.jp/tsc/std-pdf/ED-7500A.pdf#page=148)")
 		(tags "SOT TO_SOT_SMD SC-70 SOT-323")
 		(property "Reference" "D1"
@@ -5922,7 +5922,7 @@
 	(footprint "MiBeesFly:XR1 Nano"
 		(layer "F.Cu")
 		(uuid "c40fc364-748b-442f-9600-90da03df96fe")
-		(at 215.9 28.5)
+		(at 515.4 41.4)
 		(property "Reference" "U6"
 			(at 7.2 1.9 0)
 			(unlocked yes)
@@ -6112,7 +6112,7 @@
 	(footprint "MiBeesFly:BMI323_shuttleboard"
 		(layer "F.Cu")
 		(uuid "c7c0806c-2d63-4b12-bc77-a269add81009")
-		(at 128.434 158.308)
+		(at 427.934 171.208)
 		(property "Reference" "U4"
 			(at 11.226 4.622 0)
 			(unlocked yes)
@@ -6436,7 +6436,7 @@
 	(footprint "MiBeesFly:DC-DC Converter"
 		(layer "F.Cu")
 		(uuid "cb2cf1f6-cba2-4349-bf6f-fe13119557fe")
-		(at 181.35 85.65)
+		(at 480.85 98.55)
 		(property "Reference" "U9"
 			(at 0.768 -1.305 0)
 			(unlocked yes)
@@ -6662,7 +6662,7 @@
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "ce31638f-74a2-4720-bc82-794d87e84d9a")
-		(at 257.5 67.46)
+		(at 557 80.36)
 		(descr "Through hole straight pin header, 1x03, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x03 2.54mm single row")
 		(property "Reference" "J3"
@@ -6893,7 +6893,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/PWM2")
+			(net "/ESC2")
 			(pinfunction "Pin_3_3")
 			(pintype "passive")
 			(uuid "cc71efdd-df4a-45b7-a774-6b017d488478")
@@ -6914,7 +6914,7 @@
 	(footprint "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
 		(layer "F.Cu")
 		(uuid "fdbf3c25-07db-45ed-b80e-1340251c2b2b")
-		(at 256.5 55.5)
+		(at 556 68.4)
 		(descr "JST XH series connector, B4B-XH-A (http://www.jst-mfg.com/product/pdf/eng/eXH.pdf)")
 		(tags "connector JST XH vertical")
 		(property "Reference" "J1"
