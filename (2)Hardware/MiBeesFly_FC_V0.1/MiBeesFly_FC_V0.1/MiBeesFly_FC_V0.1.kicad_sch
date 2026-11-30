@@ -9577,7 +9577,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CAN1"
+		(property "Value" "ESC_5V+"
 			(at 64.77 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10394,7 +10394,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CAN1"
+		(property "Value" "CAN1_JMP"
 			(at 105.41 223.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10545,25 +10545,23 @@
 		(fields_autoplaced yes)
 		(uuid "3667f56e-e547-4683-acd0-80c459ea4700")
 		(property "Reference" "J3"
-			(at 39.37 110.4899 0)
+			(at 41.91 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "PWM2"
-			(at 39.37 113.0299 0)
+		(property "Value" "ESC2"
+			(at 41.91 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
@@ -12376,7 +12374,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PWM1"
+		(property "Value" "CAN1"
 			(at 129.54 231.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12989,7 +12987,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CAN1"
+		(property "Value" "+5V"
 			(at 52.07 189.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13218,25 +13216,23 @@
 		(fields_autoplaced yes)
 		(uuid "c236bf89-5a6a-4e8d-af94-41d32027d85c")
 		(property "Reference" "J5"
-			(at 39.37 146.0499 0)
+			(at 41.91 138.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "PWM4"
-			(at 39.37 148.5899 0)
+		(property "Value" "ESC4"
+			(at 41.91 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
@@ -13969,25 +13965,23 @@
 		(fields_autoplaced yes)
 		(uuid "dc10dd96-9c44-4307-8579-484b5145c82b")
 		(property "Reference" "J4"
-			(at 39.37 128.2699 0)
+			(at 41.91 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "PWM3"
-			(at 39.37 130.8099 0)
+		(property "Value" "ESC2"
+			(at 41.91 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
@@ -14133,25 +14127,23 @@
 		(fields_autoplaced yes)
 		(uuid "e9f4c25b-9f6b-492d-bf43-fcd32326afda")
 		(property "Reference" "J2"
-			(at 39.37 92.7099 0)
+			(at 41.91 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "PWM1"
-			(at 39.37 95.2499 0)
+		(property "Value" "ESC1"
+			(at 41.91 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
