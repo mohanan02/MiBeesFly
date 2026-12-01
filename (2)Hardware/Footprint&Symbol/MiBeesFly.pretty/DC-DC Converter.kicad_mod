@@ -7,7 +7,7 @@
 		(at 0.768 -1.305 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "831a1d00-c14c-400f-90ed-a5b27abd9f00")
+		(uuid "48e1c3b7-ae5a-4a7a-b15d-585533030f59")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 		(at 0.768 0.195 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "eb924c5c-c926-4e26-9594-41da0ac495d2")
+		(uuid "44ceed05-f2d1-4e04-b47a-d6a6c66fb755")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "29559c82-17ea-4e52-819c-5d7f915973f5")
+		(uuid "e6b136f1-0e33-41f2-ac7c-711d455b0e0d")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "7a55c167-bcab-49c3-8797-4da39a150d07")
+		(uuid "b9314851-8cf5-4ff0-9b0f-c31c1a0fd108")
 		(effects
 			(font
 				(size 1 1)
@@ -63,7 +63,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "e95ec130-41c1-4466-93e7-21f7901175db")
+		(uuid "501a22a5-c36b-4726-a43b-b38bbf64c10d")
 	)
 	(fp_line
 		(start -14.3 -10.1)
@@ -73,7 +73,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "53ac9de2-3187-412f-9f1a-ca98daa90432")
+		(uuid "5c97b55a-cb7f-4ad6-8709-2c8befea867b")
 	)
 	(fp_line
 		(start -14.3 11.4)
@@ -83,7 +83,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "da82b4c3-414b-4a51-b5f2-52e8c86e9877")
+		(uuid "48a64e0e-d8a0-4738-b0de-715f9389b2c3")
 	)
 	(fp_line
 		(start 15.2 -10.1)
@@ -93,13 +93,13 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "eae88f52-1412-440a-a9f3-5762127975c5")
+		(uuid "85c23777-59d5-4549-981a-f522a1f8e7ce")
 	)
 	(fp_text user "DC-DC Converter"
 		(at 0.768 1.695 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "a676cf29-4c89-4849-bbf2-322d7a349538")
+		(uuid "1b2a08cf-6c86-458c-a71e-fcae95de6bf9")
 		(effects
 			(font
 				(size 1 1)
@@ -114,7 +114,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "22e3587a-e9bb-4e43-8446-f6357a46dad6")
+		(uuid "8ae1f344-b737-41eb-97ad-e80b118541db")
 	)
 	(pad "2" thru_hole roundrect
 		(at -11.3 -5.26)
@@ -123,7 +123,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "43690318-a259-4b3a-8b02-a61faeb0534d")
+		(uuid "070363c8-4741-4729-8cce-138c967f34f2")
 	)
 	(pad "3" thru_hole roundrect
 		(at -11.3 5.67)
@@ -132,7 +132,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "b4cae4a9-1c6f-4eb1-8859-6296b8b1b1b5")
+		(uuid "2d252e12-5d50-4f39-b0ad-206977349d1d")
 	)
 	(pad "4" thru_hole roundrect
 		(at -11.3 8.21)
@@ -141,25 +141,25 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "9e0d23ee-a371-4737-aeec-f3e6b221ee3e")
+		(uuid "f2400c91-1d87-48ca-a2d8-37a5755b5b91")
 	)
 	(pad "5" thru_hole roundrect
-		(at 12.068 8.845)
+		(at 12.068 8.2)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "22510f27-7933-4609-ac94-682cdb3e01d0")
+		(uuid "0a278451-b601-4125-96d0-2a1714480789")
 	)
 	(pad "6" thru_hole roundrect
-		(at 12.068 5.67)
+		(at 12.068 5.025)
 		(size 1.7 1.7)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "ab004325-c79a-43d7-9274-697137482d4b")
+		(uuid "584f2e4a-82a7-406d-9962-25e4642077fc")
 	)
 	(pad "7" thru_hole roundrect
 		(at 12.068 -5.26)
@@ -168,7 +168,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "7329cdd0-878a-499f-b53c-642de643d44a")
+		(uuid "d450d83d-c067-495e-87a1-b9661f58e346")
 	)
 	(pad "8" thru_hole roundrect
 		(at 12.068 -7.8)
@@ -177,7 +177,23 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(roundrect_rratio 0.15)
-		(uuid "dae83156-4aec-45d9-9ed6-a4fdeea73d90")
+		(uuid "e753af75-40c2-41f0-bd26-5f9f3ce9c61c")
+	)
+	(pad "H" thru_hole circle
+		(at -6.8076 8.21)
+		(size 2 2)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4045f342-f6f1-460d-aa4d-4911cd7cbb46")
+	)
+	(pad "H" thru_hole circle
+		(at 8.5594 -7.8)
+		(size 2 2)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e441c7a8-7615-4bdd-a937-340b56f6a84c")
 	)
 	(embedded_fonts no)
 	(model "C:/Users/hanan/Documents/GitHub/MiBeesFly/(2)Hardware/Footprint&Symbol/STEP/DFR1015_Buck_Module_4x1x02_P2.54mm.step"
