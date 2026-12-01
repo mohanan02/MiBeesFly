@@ -8153,7 +8153,7 @@
 		(uuid "0e05e2d3-79b7-4013-8fb3-13d8abb1198f")
 	)
 	(no_connect
-		(at 153.67 212.09)
+		(at 153.67 213.36)
 		(uuid "12b82cb9-7a49-4453-a952-5ac6acd84339")
 	)
 	(no_connect
@@ -8339,10 +8339,6 @@
 	(no_connect
 		(at 222.25 82.55)
 		(uuid "62a30106-8a8c-4a18-8271-0e93e32e51d0")
-	)
-	(no_connect
-		(at 222.25 207.01)
-		(uuid "654c11e8-f3ac-48a9-9973-6874ca95562d")
 	)
 	(no_connect
 		(at 222.25 49.53)
@@ -8637,10 +8633,6 @@
 		(uuid "f03666e1-3546-45f9-b8b4-37d6d2072747")
 	)
 	(no_connect
-		(at 156.21 138.43)
-		(uuid "f1d98c55-d9c2-4cc7-830c-4bbb693962a8")
-	)
-	(no_connect
 		(at 156.21 168.91)
 		(uuid "f33b8823-91b5-4054-8214-f837f1eaf77d")
 	)
@@ -8819,6 +8811,16 @@
 			(type default)
 		)
 		(uuid "150feda0-9bfe-413b-9a33-bdffec15248b")
+	)
+	(wire
+		(pts
+			(xy 222.25 207.01) (xy 233.68 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "152066a1-37be-4746-a0cd-78287b1aaecb")
 	)
 	(wire
 		(pts
@@ -10432,6 +10434,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 138.43) (xy 156.21 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c05630f0-a4ce-41a0-81aa-683a43eb32b6")
+	)
+	(wire
+		(pts
 			(xy 185.42 271.78) (xy 187.96 271.78)
 		)
 		(stroke
@@ -11050,6 +11062,16 @@
 		)
 		(uuid "092db650-f8d6-4c13-be3a-2ef71c4b4e5a")
 	)
+	(label "BMI_INT2"
+		(at 142.24 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0fbc352b-511e-4777-9256-6d895867a03c")
+	)
 	(label "UART5_RX"
 		(at 224.79 115.57 0)
 		(effects
@@ -11609,6 +11631,16 @@
 			(justify left bottom)
 		)
 		(uuid "e96e5920-3180-4636-a2e8-0170718f5735")
+	)
+	(label "BMI_INT1"
+		(at 224.79 207.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ee0b6ec8-4737-45b4-98bd-30ad2db68981")
 	)
 	(label "SPI4_MOSI"
 		(at 142.24 166.37 0)
