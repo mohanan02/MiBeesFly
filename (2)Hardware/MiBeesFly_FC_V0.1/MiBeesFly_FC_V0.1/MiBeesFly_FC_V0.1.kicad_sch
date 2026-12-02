@@ -867,6 +867,105 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "MiBeesFly:BE-882i"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -7853,12 +7952,121 @@
 			)
 			(embedded_fonts no)
 		)
-	)
-	(junction
-		(at 106.68 236.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "00b3e3af-a81d-412a-8c87-25e4ab44c283")
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 101.6 226.06)
@@ -7877,6 +8085,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "08854dd1-1b46-449e-9f95-34f09aed0d5d")
+	)
+	(junction
+		(at 106.68 236.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0aafa39c-7657-4589-b126-75befa314612")
 	)
 	(junction
 		(at 246.38 234.95)
@@ -7933,10 +8147,16 @@
 		(uuid "46a678b4-ba36-4432-8a25-408521a78d77")
 	)
 	(junction
-		(at 77.47 39.37)
+		(at 82.55 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "473d8694-0417-450f-a35e-6a3b93a1e8b0")
+	)
+	(junction
+		(at 256.54 243.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "526aca25-a80e-40dc-b9b9-c3fcae801c5e")
 	)
 	(junction
 		(at 57.15 111.76)
@@ -8071,6 +8291,12 @@
 		(uuid "b34ba025-025b-40f7-8a9f-c5c70bfe7153")
 	)
 	(junction
+		(at 237.49 234.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b4aff42c-e83f-4c40-bc53-75e27b443cf4")
+	)
+	(junction
 		(at 167.64 271.78)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8081,6 +8307,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b7ed137a-9255-4e18-b2b3-41b36d5b35db")
+	)
+	(junction
+		(at 52.07 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bbb4e8a0-9b37-45b9-9908-3810c33f221b")
 	)
 	(junction
 		(at 50.8 127)
@@ -8131,6 +8363,12 @@
 		(uuid "f8dc7d75-2f75-4aab-8f12-1b92fb9140ff")
 	)
 	(junction
+		(at 74.93 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f9ebcd5b-a806-4032-a110-c03445eacb63")
+	)
+	(junction
 		(at 203.2 271.78)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8151,10 +8389,6 @@
 	(no_connect
 		(at 222.25 143.51)
 		(uuid "0e05e2d3-79b7-4013-8fb3-13d8abb1198f")
-	)
-	(no_connect
-		(at 153.67 213.36)
-		(uuid "12b82cb9-7a49-4453-a952-5ac6acd84339")
 	)
 	(no_connect
 		(at 346.71 82.55)
@@ -8375,6 +8609,10 @@
 	(no_connect
 		(at 339.09 40.64)
 		(uuid "73e2cdb2-90c1-4641-b7e2-574d9f2d3392")
+	)
+	(no_connect
+		(at 153.67 213.36)
+		(uuid "74a017fd-89b3-41fa-8a55-bdf60d69243f")
 	)
 	(no_connect
 		(at 222.25 148.59)
@@ -8784,6 +9022,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 228.6) (xy 224.79 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "126892a0-e804-442e-88be-6632e13852db")
+	)
+	(wire
+		(pts
 			(xy 101.6 226.06) (xy 121.92 226.06)
 		)
 		(stroke
@@ -8791,16 +9039,6 @@
 			(type default)
 		)
 		(uuid "1459320c-7119-444a-9b3c-e71ff4238ba4")
-	)
-	(wire
-		(pts
-			(xy 72.39 41.91) (xy 77.47 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14daf04a-efe7-424f-ae81-5492fe4d7f7e")
 	)
 	(wire
 		(pts
@@ -8824,7 +9062,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 236.22) (xy 115.57 229.87)
+			(xy 119.38 236.22) (xy 119.38 229.87)
 		)
 		(stroke
 			(width 0)
@@ -8934,16 +9172,6 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 49.53) (xy 77.47 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fcef7ff-ed0c-45fe-8bd5-7fea9c6cc62e")
-	)
-	(wire
-		(pts
 			(xy 326.39 80.01) (xy 326.39 105.41)
 		)
 		(stroke
@@ -8964,7 +9192,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 234.95) (xy 246.38 234.95)
+			(xy 224.79 234.95) (xy 237.49 234.95)
 		)
 		(stroke
 			(width 0)
@@ -9134,7 +9362,17 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 229.87) (xy 238.76 229.87)
+			(xy 72.39 41.91) (xy 82.55 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31a4333a-b7b3-445a-832e-7e18e81f3cd6")
+	)
+	(wire
+		(pts
+			(xy 226.06 228.6) (xy 240.03 228.6)
 		)
 		(stroke
 			(width 0)
@@ -9191,6 +9429,16 @@
 			(type default)
 		)
 		(uuid "38b5ad85-ed44-416c-9ed5-83d2854216ca")
+	)
+	(wire
+		(pts
+			(xy 74.93 39.37) (xy 82.55 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "391d60dc-94b2-4d2c-add2-74d3a88c1072")
 	)
 	(wire
 		(pts
@@ -9294,7 +9542,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 222.25) (xy 238.76 229.87)
+			(xy 240.03 220.98) (xy 240.03 228.6)
 		)
 		(stroke
 			(width 0)
@@ -9394,7 +9642,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 41.91) (xy 77.47 39.37)
+			(xy 82.55 41.91) (xy 82.55 39.37)
 		)
 		(stroke
 			(width 0)
@@ -9534,7 +9782,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 33.02) (xy 77.47 39.37)
+			(xy 82.55 33.02) (xy 82.55 39.37)
 		)
 		(stroke
 			(width 0)
@@ -9654,7 +9902,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 39.37) (xy 77.47 39.37)
+			(xy 72.39 39.37) (xy 74.93 39.37)
 		)
 		(stroke
 			(width 0)
@@ -9744,7 +9992,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 236.22) (xy 115.57 236.22)
+			(xy 106.68 236.22) (xy 119.38 236.22)
 		)
 		(stroke
 			(width 0)
@@ -9841,16 +10089,6 @@
 			(type default)
 		)
 		(uuid "7838a6e1-91dd-4f54-b3d3-17cfe39ff73f")
-	)
-	(wire
-		(pts
-			(xy 327.66 45.72) (xy 339.09 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "789bef7a-27be-4ed2-b595-04088966ba86")
 	)
 	(wire
 		(pts
@@ -10044,6 +10282,16 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 234.95) (xy 246.38 234.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97db5c13-e4ef-4055-a710-cc74d62a32d8")
+	)
+	(wire
+		(pts
 			(xy 142.24 115.57) (xy 156.21 115.57)
 		)
 		(stroke
@@ -10164,6 +10412,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 49.53) (xy 77.47 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a407b49c-cb1b-45a7-a148-16778195424f")
+	)
+	(wire
+		(pts
 			(xy 339.09 38.1) (xy 325.12 38.1)
 		)
 		(stroke
@@ -10264,6 +10522,16 @@
 	)
 	(wire
 		(pts
+			(xy 327.66 45.72) (xy 339.09 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae43a716-962e-461b-8ae0-3af2cca379a3")
+	)
+	(wire
+		(pts
 			(xy 45.72 44.45) (xy 52.07 44.45)
 		)
 		(stroke
@@ -10324,7 +10592,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 229.87) (xy 121.92 229.87)
+			(xy 119.38 229.87) (xy 121.92 229.87)
 		)
 		(stroke
 			(width 0)
@@ -11033,7 +11301,7 @@
 		(uuid "ff5a5aa5-559a-486a-ad08-a3637649dda8")
 	)
 	(label "SPI1_MOSI"
-		(at 370.84 40.64 0)
+		(at 381 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11043,7 +11311,7 @@
 		(uuid "003049da-ec54-40c7-9473-2d3171db53a5")
 	)
 	(label "SPI2_INT1"
-		(at 287.02 90.17 0)
+		(at 295.91 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11053,7 +11321,7 @@
 		(uuid "07c42943-d6a3-41aa-82c4-28ebba522e30")
 	)
 	(label "BMI_INT1"
-		(at 328.93 45.72 0)
+		(at 327.66 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11073,7 +11341,7 @@
 		(uuid "0fbc352b-511e-4777-9256-6d895867a03c")
 	)
 	(label "UART5_RX"
-		(at 224.79 115.57 0)
+		(at 233.68 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11093,7 +11361,7 @@
 		(uuid "1408fa6a-ec84-45ad-bd23-a8951752ebdf")
 	)
 	(label "UART4_RX"
-		(at 370.84 139.7 0)
+		(at 381 139.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11113,7 +11381,7 @@
 		(uuid "21a3df36-ea00-4cb1-8081-9061f2987189")
 	)
 	(label "BMI_INT2"
-		(at 328.93 48.26 0)
+		(at 327.66 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11133,7 +11401,7 @@
 		(uuid "2e8c49b0-94bf-474c-9f88-b80f476d308c")
 	)
 	(label "CAN1_RXD"
-		(at 223.52 102.87 0)
+		(at 233.68 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11143,7 +11411,7 @@
 		(uuid "317f53af-cacc-47cb-a39a-7a3cdb3a4eb9")
 	)
 	(label "UART4_RX"
-		(at 224.79 151.13 0)
+		(at 233.68 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11163,7 +11431,7 @@
 		(uuid "33ed7ac6-bc52-4acd-b6e8-f7feb3ef50d0")
 	)
 	(label "SPI1_MISO"
-		(at 223.52 54.61 0)
+		(at 233.68 54.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11173,7 +11441,7 @@
 		(uuid "4399ffe6-d11b-4ff7-98fe-b08d61f8c084")
 	)
 	(label "SPI2_SCK"
-		(at 224.79 107.95 0)
+		(at 233.68 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11193,7 +11461,7 @@
 		(uuid "47a8481c-09d5-4b8d-a459-445e690efd69")
 	)
 	(label "ESC1"
-		(at 73.66 96.52 0)
+		(at 78.74 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11203,7 +11471,7 @@
 		(uuid "4aab72ee-57fe-4827-8568-7f35ec962d79")
 	)
 	(label "SPI2_CS"
-		(at 288.29 87.63 0)
+		(at 295.91 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11223,7 +11491,7 @@
 		(uuid "5343f3ae-3619-4f08-b6cf-b07a0e7c34ca")
 	)
 	(label "UART5_TX"
-		(at 224.79 113.03 0)
+		(at 233.68 113.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11243,7 +11511,7 @@
 		(uuid "56aff280-0371-4eda-ae8c-a4f489bed918")
 	)
 	(label "SPI1_MOSI"
-		(at 223.52 57.15 0)
+		(at 233.68 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11253,7 +11521,7 @@
 		(uuid "5a47b916-92ee-46ea-a41a-f5a18e835144")
 	)
 	(label "SPI1_MISO"
-		(at 370.84 38.1 0)
+		(at 381 38.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11273,7 +11541,7 @@
 		(uuid "63ec2535-a70f-426a-9182-1737ade092d5")
 	)
 	(label "SPI1_SCK"
-		(at 370.84 35.56 0)
+		(at 381 35.56 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11283,7 +11551,7 @@
 		(uuid "7001baa8-9809-4d85-b787-bace22ee63e4")
 	)
 	(label "SPI1_CS"
-		(at 370.84 33.02 0)
+		(at 381 33.02 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11293,7 +11561,7 @@
 		(uuid "78a8c9e4-3e55-4e4e-8d5d-4b22880d6c88")
 	)
 	(label "UART7_TX"
-		(at 224.79 90.17 0)
+		(at 233.68 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11303,7 +11571,7 @@
 		(uuid "796efebd-6869-4465-b9e4-749db3dbac03")
 	)
 	(label "SPI2_MOSI"
-		(at 223.52 120.65 0)
+		(at 233.68 120.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11313,7 +11581,7 @@
 		(uuid "7d288efa-fbdd-427f-a622-4b0bd7167801")
 	)
 	(label "ESC2"
-		(at 228.6 140.97 0)
+		(at 233.68 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11323,7 +11591,7 @@
 		(uuid "7de3c1ba-a631-4ad3-9cb9-b67e1c1c9197")
 	)
 	(label "SPI1_SCK"
-		(at 224.79 52.07 0)
+		(at 233.68 52.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11333,7 +11601,7 @@
 		(uuid "802b15e7-6000-49fc-a5c6-c2ff2f426ae7")
 	)
 	(label "SPI4_MISO"
-		(at 370.84 87.63 0)
+		(at 381 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11343,7 +11611,7 @@
 		(uuid "80a3c708-93e4-496c-bf01-14497338deeb")
 	)
 	(label "UART4_TX"
-		(at 224.79 153.67 0)
+		(at 233.68 153.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11412,8 +11680,18 @@
 		)
 		(uuid "8f997361-5a42-4d2a-a27e-732df561fe99")
 	)
+	(label "CANL_N"
+		(at 111.76 236.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "93b8b5ca-1660-4cf0-8a6b-323c21e36c75")
+	)
 	(label "ESC2"
-		(at 74.93 114.3 0)
+		(at 80.01 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11423,7 +11701,7 @@
 		(uuid "93f86d7e-49de-43d6-be27-e369c3c4ff77")
 	)
 	(label "I2C1_SCL"
-		(at 224.79 97.79 0)
+		(at 233.68 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11463,7 +11741,7 @@
 		(uuid "b04eee9b-f7f0-4347-bbd9-c28fd03274c9")
 	)
 	(label "ESC4"
-		(at 73.66 149.86 0)
+		(at 78.74 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11473,7 +11751,7 @@
 		(uuid "b0ca06b6-c26f-4024-b8a9-28238c5299b8")
 	)
 	(label "SPI1_CS"
-		(at 226.06 204.47 0)
+		(at 233.68 204.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11483,7 +11761,7 @@
 		(uuid "b8747a31-377f-41f3-89df-3ad1de51842d")
 	)
 	(label "SPI2_INT1"
-		(at 223.52 85.09 0)
+		(at 233.68 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11493,7 +11771,7 @@
 		(uuid "b8fad2a8-f082-456c-bc66-33f5b90e6b24")
 	)
 	(label "SPI2_MISO"
-		(at 285.75 85.09 0)
+		(at 295.91 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11502,8 +11780,18 @@
 		)
 		(uuid "be436b04-2560-4fed-9364-c0a5903c0a14")
 	)
+	(label "CANH_P"
+		(at 115.57 226.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bec84dec-c226-4898-89ab-452a60f878c0")
+	)
 	(label "I2C1_SDA"
-		(at 224.79 105.41 0)
+		(at 233.68 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11513,7 +11801,7 @@
 		(uuid "c70451d2-baac-43d2-b4af-e0ea6229ceb9")
 	)
 	(label "CAN1_TXD"
-		(at 224.79 171.45 0)
+		(at 233.68 171.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11523,7 +11811,7 @@
 		(uuid "c9cbd7ab-0326-4f81-878d-dd475c058837")
 	)
 	(label "I2C1_SCL"
-		(at 372.11 132.08 0)
+		(at 381 132.08 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11533,7 +11821,7 @@
 		(uuid "ce523028-a6b7-4799-b5e8-349ec8b9c953")
 	)
 	(label "SPI4_MOSI"
-		(at 370.84 82.55 0)
+		(at 381 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11563,7 +11851,7 @@
 		(uuid "d5b6e8ac-7d2c-4c33-b24f-13c47c1c869d")
 	)
 	(label "ESC1"
-		(at 228.6 110.49 0)
+		(at 233.68 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11573,7 +11861,7 @@
 		(uuid "d5d233ce-90bf-416f-83f2-9d7b0faadac1")
 	)
 	(label "SPI4_SCK"
-		(at 370.84 85.09 0)
+		(at 381 85.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11583,7 +11871,7 @@
 		(uuid "dd00ba01-087d-4b16-a476-30b3d3856e4f")
 	)
 	(label "ESC4"
-		(at 228.6 39.37 0)
+		(at 233.68 39.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11593,7 +11881,7 @@
 		(uuid "dddfe23e-67a5-4fac-9382-bcea20743195")
 	)
 	(label "ESC3"
-		(at 228.6 199.39 0)
+		(at 233.68 199.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11603,7 +11891,7 @@
 		(uuid "e27629c8-05f7-4016-90e3-86ddb3ffb771")
 	)
 	(label "SPI2_MISO"
-		(at 223.52 130.81 0)
+		(at 233.68 130.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11623,7 +11911,7 @@
 		(uuid "e6fc9948-3bec-4ca9-903e-8cc4880569b4")
 	)
 	(label "ESC3"
-		(at 73.66 132.08 0)
+		(at 78.74 132.08 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11633,7 +11921,7 @@
 		(uuid "e96e5920-3180-4636-a2e8-0170718f5735")
 	)
 	(label "BMI_INT1"
-		(at 224.79 207.01 0)
+		(at 233.68 207.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11747,7 +12035,7 @@
 		(dnp no)
 		(uuid "035d9619-4810-4474-8e62-f9ee6c139252")
 		(property "Reference" "U9"
-			(at 64.77 53.34 0)
+			(at 60.96 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11756,8 +12044,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 62.23 52.07 0)
+		(property "Value" "DC-DC Converter"
+			(at 64.77 55.626 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11766,8 +12054,9 @@
 				)
 			)
 		)
-		(property "Footprint" "DC-DC Converter"
+		(property "Footprint" "MiBeesFly:DC-DC Converter"
 			(at 63.754 35.56 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12080,6 +12369,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 121.92 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "12f7b24a-b6df-4600-b441-d50cb1ba42a5")
+		(property "Reference" "H2"
+			(at 124.46 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 124.46 27.9399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3mm"
+			(at 121.92 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 121.92 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "MiBeesFly_FC_V0.1"
+				(path "/a95594ef-a459-4238-9c33-5091279aeb56"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 283.21 95.25 0)
 		(unit 1)
@@ -12386,6 +12751,82 @@
 			(project "MiBeesFly_FC_V0.1"
 				(path "/a95594ef-a459-4238-9c33-5091279aeb56"
 					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 102.87 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2b858afc-82ea-4abd-b7a4-f907959ce0ba")
+		(property "Reference" "H3"
+			(at 105.41 34.2899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 105.41 36.8299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3mm"
+			(at 102.87 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 102.87 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "MiBeesFly_FC_V0.1"
+				(path "/a95594ef-a459-4238-9c33-5091279aeb56"
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -12801,7 +13242,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3b67c32f-89e8-4e26-9de1-9ec8c088e309")
 		(property "Reference" "U8"
 			(at 66.04 224.79 0)
@@ -12813,8 +13253,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 59.69 226.06 0)
+		(property "Value" "TCAN3403DRQ1(MODULE)"
+			(at 66.294 239.522 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12823,8 +13263,9 @@
 				)
 			)
 		)
-		(property "Footprint" "TCAN3403DRQ1(MODULE)"
+		(property "Footprint" "MiBeesFly:TCAN3403DRQ1(MODULE)"
 			(at 67.31 240.03 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13066,8 +13507,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 360.68 219.71 0)
+		(property "Value" "XR1 Nano"
+			(at 364.49 232.664 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13076,8 +13517,9 @@
 				)
 			)
 		)
-		(property "Footprint" "XR1 Nano"
+		(property "Footprint" "MiBeesFly:XR1 Nano"
 			(at 359.41 232.918 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13132,7 +13574,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 238.76 222.25 0)
+		(at 240.03 220.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13143,7 +13585,7 @@
 		(fields_autoplaced yes)
 		(uuid "49c7afb0-6c45-4571-997c-c6a1fc1564ec")
 		(property "Reference" "#PWR02"
-			(at 238.76 226.06 0)
+			(at 240.03 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13154,7 +13596,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 238.76 217.17 0)
+			(at 240.03 215.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13164,7 +13606,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 238.76 222.25 0)
+			(at 240.03 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13175,7 +13617,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 238.76 222.25 0)
+			(at 240.03 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13186,7 +13628,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 238.76 222.25 0)
+			(at 240.03 220.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13291,6 +13733,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 237.49 234.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4b4e6981-4ee2-4b01-b06f-cd135a460a43")
+		(property "Reference" "#FLG04"
+			(at 237.49 233.045 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 237.49 229.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 237.49 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 237.49 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 237.49 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8c80c05d-2e18-45c0-adae-32516b064847")
+		)
+		(instances
+			(project "MiBeesFly_FC_V0.1"
+				(path "/a95594ef-a459-4238-9c33-5091279aeb56"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "MiBeesFly:SDCardInterfaceModule")
 		(at 351.79 77.47 0)
 		(unit 1)
@@ -13300,7 +13820,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4d7847e1-43c4-4b1f-b6e3-63919dfb4ad8")
 		(property "Reference" "U7"
 			(at 355.6 73.66 0)
@@ -13312,8 +13831,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 351.79 77.47 0)
+		(property "Value" "SDCArdInterfaceModule(Jaycar)"
+			(at 351.028 104.902 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13322,8 +13841,9 @@
 				)
 			)
 		)
-		(property "Footprint" "SDCArdInterfaceModule(Jaycar)"
+		(property "Footprint" "MiBeesFly:SDCArdInterfaceModule(Jaycar)"
 			(at 355.6 76.2 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13728,6 +14248,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 121.92 35.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5f9e3d3d-2a18-44f6-a973-48054471ac06")
+		(property "Reference" "H4"
+			(at 124.46 34.2899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 124.46 36.8299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3mm"
+			(at 121.92 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 121.92 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "MiBeesFly_FC_V0.1"
+				(path "/a95594ef-a459-4238-9c33-5091279aeb56"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 369.57 102.87 0)
 		(unit 1)
@@ -13827,8 +14423,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 365.76 176.53 0)
+		(property "Value" "MMC5983 MA"
+			(at 367.284 190.246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13837,8 +14433,9 @@
 				)
 			)
 		)
-		(property "Footprint" "MMC5983 MA"
+		(property "Footprint" "MiBeesFly:MMC5983 MA"
 			(at 362.458 189.738 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14684,6 +15281,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 102.87 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "978b6658-e378-42d0-8eef-d1ccb0c31e5b")
+		(property "Reference" "H1"
+			(at 105.41 25.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 105.41 27.9399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3mm"
+			(at 102.87 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 102.87 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "MiBeesFly_FC_V0.1"
+				(path "/a95594ef-a459-4238-9c33-5091279aeb56"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x03")
 		(at 127 229.87 0)
 		(unit 1)
@@ -14789,8 +15462,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 271.78 80.01 0)
+		(property "Value" "BMP390"
+			(at 274.828 93.726 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14799,8 +15472,9 @@
 				)
 			)
 		)
-		(property "Footprint" "BMP390"
+		(property "Footprint" "MiBeesFly:BMP390"
 			(at 274.574 92.964 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14885,8 +15559,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 351.79 38.1 0)
+		(property "Value" "BMI323_shuttleboard"
+			(at 354.33 56.134 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14895,8 +15569,9 @@
 				)
 			)
 		)
-		(property "Footprint" "BMI323_shuttleboard"
+		(property "Footprint" "MiBeesFly:BMI323_shuttleboard"
 			(at 353.822 56.642 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15301,6 +15976,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 256.54 243.84 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b372d152-eade-4561-9bd7-2bba0aaa707b")
+		(property "Reference" "#FLG05"
+			(at 258.445 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 260.35 243.8399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 256.54 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 256.54 243.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c461d35a-58ec-48e5-bbb1-545091bb3b2e")
+		)
+		(instances
+			(project "MiBeesFly_FC_V0.1"
+				(path "/a95594ef-a459-4238-9c33-5091279aeb56"
+					(reference "#FLG05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 341.63 175.26 0)
 		(unit 1)
@@ -15529,6 +16283,84 @@
 			(project "MiBeesFly_FC_V0.1"
 				(path "/a95594ef-a459-4238-9c33-5091279aeb56"
 					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 52.07 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c0277fbf-f2d8-482e-825b-bcd6e061966b")
+		(property "Reference" "#FLG03"
+			(at 52.07 37.465 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 52.07 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 52.07 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1e861306-b364-4477-a71c-0a9f6c934f30")
+		)
+		(instances
+			(project "MiBeesFly_FC_V0.1"
+				(path "/a95594ef-a459-4238-9c33-5091279aeb56"
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -15937,6 +16769,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 74.93 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dc69a6d4-3ba2-458c-baaa-6f462bb7d49e")
+		(property "Reference" "#FLG01"
+			(at 74.93 37.465 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 74.93 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 74.93 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "415c5d9d-2edb-4f7d-a12a-030955965635")
+		)
+		(instances
+			(project "MiBeesFly_FC_V0.1"
+				(path "/a95594ef-a459-4238-9c33-5091279aeb56"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "MiBeesFly:STM32F767ZITX")
 		(at 165.1 31.75 0)
 		(unit 1)
@@ -15946,10 +16856,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ddc606bf-783e-43f3-9a29-a9f7ff85bdfb")
 		(property "Reference" "U1"
-			(at 209.1533 29.21 0)
+			(at 210.058 29.972 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15959,8 +16868,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" ""
-			(at 165.1 31.75 0)
+		(property "Value" "NUCLEO_STM32F767ZI"
+			(at 219.456 32.258 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15969,8 +16878,9 @@
 				)
 			)
 		)
-		(property "Footprint" "NUCLEO_STM32F767ZI"
+		(property "Footprint" "MiBeesFly:NUCLEO_STM32F767ZI"
 			(at 209.1533 31.75 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16673,7 +17583,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 77.47 33.02 0)
+		(at 82.55 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16684,7 +17594,7 @@
 		(fields_autoplaced yes)
 		(uuid "eab833f5-05e6-4494-ae7c-c5f2e45fad04")
 		(property "Reference" "#PWR027"
-			(at 77.47 36.83 0)
+			(at 82.55 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16695,7 +17605,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 77.47 27.94 0)
+			(at 82.55 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16705,7 +17615,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 77.47 33.02 0)
+			(at 82.55 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16716,7 +17626,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 77.47 33.02 0)
+			(at 82.55 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16727,7 +17637,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 77.47 33.02 0)
+			(at 82.55 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16926,8 +17836,8 @@
 				)
 			)
 		)
-		(property "Value" ""
-			(at 350.52 134.62 0)
+		(property "Value" "BE-882i"
+			(at 355.346 144.018 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16936,8 +17846,9 @@
 				)
 			)
 		)
-		(property "Footprint" "BE-882i"
+		(property "Footprint" "MiBeesFly:BE-882i"
 			(at 354.076 143.764 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16990,6 +17901,85 @@
 			(project "MiBeesFly_FC_V0.1"
 				(path "/a95594ef-a459-4238-9c33-5091279aeb56"
 					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 77.47 49.53 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fe5eb18c-9f91-43d0-a043-39d81dd9e90c")
+		(property "Reference" "#FLG02"
+			(at 79.375 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 81.28 49.5299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 77.47 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 77.47 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8e2d7a36-e1f4-496d-9cb4-dff2cffe57d2")
+		)
+		(instances
+			(project "MiBeesFly_FC_V0.1"
+				(path "/a95594ef-a459-4238-9c33-5091279aeb56"
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
