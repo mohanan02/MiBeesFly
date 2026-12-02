@@ -7,6 +7,12 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "MiBeesFly")
+		(date "2026-12-02")
+		(rev "MiBeesFly V 1")
+		(company "Author : mohanan02")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(4 "In1.Cu" power)

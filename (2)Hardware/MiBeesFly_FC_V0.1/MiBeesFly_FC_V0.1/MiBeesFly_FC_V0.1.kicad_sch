@@ -7,7 +7,7 @@
 	(title_block
 		(title "MiBeesFly_FC")
 		(date "2026-11-17")
-		(rev "MiBeesFly_FC_V0.1")
+		(rev "MiBeesFly_FC_V 1")
 		(comment 4 "Author:mohanan02")
 	)
 	(lib_symbols
