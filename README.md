@@ -49,15 +49,15 @@ the next thing I touch is KiCad. There's no schematic or firmware yet, and a few
 [open items](#open-items) need closing before the schematic is final.
 
 ```
-Overall progress   ████░░░░░░░░░░░░░░░░   ~20%
+Overall progress   ███████░░░░░░░░░   ~40%
 ```
 
 | Milestone | Scope | Progress |
 |---|---|---|
-| — | Research and parts procurement | `█████████░` 95% — 13 orders placed |
-| **M1** | High-level design — parts, power tree, interfaces, block diagram | `█████████░` 90% — open items remain |
-| **M2** | Carrier schematic in KiCad | `░░░░░░░░░░` 0% — **next** |
-| **M3** | PCB layout | `░░░░░░░░░░` 0% |
+| — | Research and parts procurement | `█████████` 100% — 13 orders placed |
+| **M1** | High-level design — parts, power tree, interfaces, block diagram | `████████████` 100% — open items remain |
+| **M2** | Carrier schematic in KiCad | `████████████` 100% — **next** |
+| **M3** | PCB layout | `████████████` 100% |
 | **M4** | Fabrication and remaining parts ordered | `░░░░░░░░░░` 0% |
 | **M5** | Assembly and soldering | `░░░░░░░░░░` 0% |
 | **M6** | Board bring-up — rails metered on a current-limited supply before the Nucleo goes in, then one sensor at a time | `░░░░░░░░░░` 0% |
