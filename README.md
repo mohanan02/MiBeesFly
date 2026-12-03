@@ -69,7 +69,10 @@ Overall progress   ███████░░░░░░░░░   ~40%
 
 ![PCB front](%281%29HIghLevelDesign%26%28NOTES%29/%28Front%29MiBeesFly_FC_V0.1.png)
 
-![PCB third picture](%281%29HIghLevelDesign%26%28NOTES%29/%28Front%29MiBeesFly_FC_V0.1.png)
+<img width="2490" height="1630" alt="image" src="https://github.com/user-attachments/assets/101a534f-6c69-4e72-a295-17d26fec955f" />
+
+
+
 ---
 
 ## Why build it instead of buying one
