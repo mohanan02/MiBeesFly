@@ -65,13 +65,13 @@ Overall progress   ███████░░░░░░░░░   ~40%
 | **M8** | Stabilised flight — attitude estimation, rate and angle loops, arming, failsafe, first hover | `░░░░░░░░░░` 0% |
 | **M9** | Autonomous position hold — GNSS + baro outdoors, flow + lidar indoors, clean handover between them | `░░░░░░░░░░` 0% |
 
+## Final PCB design on KiCAD
+# PCB BACK
 ![PCB back](%281%29HIghLevelDesign%26%28NOTES%29/%28Back%29MiBeesFly_FC_V0.1.png)
-
+# PCB FRONT
 ![PCB front](%281%29HIghLevelDesign%26%28NOTES%29/%28Front%29MiBeesFly_FC_V0.1.png)
-
-<img width="2490" height="1630" alt="image" src="https://github.com/user-attachments/assets/101a534f-6c69-4e72-a295-17d26fec955f" />
-
-
+# PCB EITOR
+<img width="2000" height="1414" alt="image" src="https://github.com/user-attachments/assets/644f94aa-f33a-4464-85a0-c424d49c2b70" />
 
 ---
 
