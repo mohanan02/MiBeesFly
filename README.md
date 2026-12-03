@@ -65,13 +65,11 @@ Overall progress   ███████░░░░░░░░░   ~40%
 | **M8** | Stabilised flight — attitude estimation, rate and angle loops, arming, failsafe, first hover | `░░░░░░░░░░` 0% |
 | **M9** | Autonomous position hold — GNSS + baro outdoors, flow + lidar indoors, clean handover between them | `░░░░░░░░░░` 0% |
 
-Work is tracked as 33 issues across these 9 milestones.
+![PCB back](%281%29HIghLevelDesign%26%28NOTES%29/%28Back%29MiBeesFly_FC_V0.1.png)
 
-[(1)HIghLevelDesign&(NOTES)/(Back)MiBeesFly_FC_V0.1.png](https://github.com/mohanan02/MiBeesFly/commit/f3d7ebc44ad65b6c85b4b95217965ec310e280da)
+![PCB front](%281%29HIghLevelDesign%26%28NOTES%29/%28Front%29MiBeesFly_FC_V0.1.png)
 
-(1)HIghLevelDesign&(NOTES)/(Front)MiBeesFly_FC_V0.1.png(https://github.com/mohanan02/MiBeesFly/commit/f3d7ebc44ad65b6c85b4b95217965ec310e280da)
-
-(1)HIghLevelDesign&(NOTES)/(Front)MiBeesFly_FC_V0.1.png(https://github.com/mohanan02/MiBeesFly/commit/f3d7ebc44ad65b6c85b4b95217965ec310e280da)
+![PCB third picture](%281%29HIghLevelDesign%26%28NOTES%29/%28Front%29MiBeesFly_FC_V0.1.png)
 ---
 
 ## Why build it instead of buying one
