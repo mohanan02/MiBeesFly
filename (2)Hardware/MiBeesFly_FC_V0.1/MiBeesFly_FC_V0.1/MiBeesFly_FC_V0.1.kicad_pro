@@ -531,7 +531,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../../manufacturing/",
       "specctra_dsn": "",
       "vrml": ""
     },
