@@ -67,6 +67,11 @@ Overall progress   ███████░░░░░░░░░   ~40%
 
 Work is tracked as 33 issues across these 9 milestones.
 
+[(1)HIghLevelDesign&(NOTES)/(Back)MiBeesFly_FC_V0.1.png](https://github.com/mohanan02/MiBeesFly/commit/f3d7ebc44ad65b6c85b4b95217965ec310e280da)
+
+(1)HIghLevelDesign&(NOTES)/(Front)MiBeesFly_FC_V0.1.png(https://github.com/mohanan02/MiBeesFly/commit/f3d7ebc44ad65b6c85b4b95217965ec310e280da)
+
+(1)HIghLevelDesign&(NOTES)/(Front)MiBeesFly_FC_V0.1.png(https://github.com/mohanan02/MiBeesFly/commit/f3d7ebc44ad65b6c85b4b95217965ec310e280da)
 ---
 
 ## Why build it instead of buying one
