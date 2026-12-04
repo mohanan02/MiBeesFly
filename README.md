@@ -66,12 +66,18 @@ Overall progress   ███████░░░░░░░░░   ~40%
 | **M9** | Autonomous position hold — GNSS + baro outdoors, flow + lidar indoors, clean handover between them | `░░░░░░░░░░` 0% |
 
 ## Final PCB design on KiCAD
-# PCB BACK
+## PCB BACK
 ![PCB back](%281%29HIghLevelDesign%26%28NOTES%29/%28Back%29MiBeesFly_FC_V0.1.png)
-# PCB FRONT
+## PCB FRONT
 ![PCB front](%281%29HIghLevelDesign%26%28NOTES%29/%28Front%29MiBeesFly_FC_V0.1.png)
-# PCB EITOR
+## PCB EITOR
 <img width="2000" height="1414" alt="image" src="https://github.com/user-attachments/assets/644f94aa-f33a-4464-85a0-c424d49c2b70" />
+
+## PCB gerber 3D view front
+<img width="770" height="770" alt="image" src="https://github.com/user-attachments/assets/5a6982f5-a258-4ece-b149-e95d976ae5a5" />
+
+## PCB gerber 3D view back
+<img width="761" height="758" alt="image" src="https://github.com/user-attachments/assets/94d48385-c1c5-408d-bf12-a7ffe7666fd9" />
 
 ---
 
