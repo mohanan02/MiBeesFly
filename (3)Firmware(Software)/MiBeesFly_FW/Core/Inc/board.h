@@ -25,20 +25,31 @@
 
 #include "main.h"   /* CubeMX: pulls in stm32f7xx_hal.h */
 
-/* ---- Peripheral handles created by CubeMX (in main.c or spi.c/i2c.c/usart.c/tim.c) ---- */
+/* ---- Peripheral handles created by CubeMX (in main.c or spi.c/i2c.c/usart.c/tim.c) ----
+ * Each group is only declared when that kind of peripheral is switched on in
+ * CubeMX, so you can test one part at a time: a project with only SPI1 and
+ * USART3 switched on still builds and runs the IMU test. */
+#ifdef HAL_SPI_MODULE_ENABLED
 extern SPI_HandleTypeDef  hspi1;    /* BMI323   */
 extern SPI_HandleTypeDef  hspi2;    /* BMP390   */
 extern SPI_HandleTypeDef  hspi4;    /* microSD  */
+#endif
+#ifdef HAL_I2C_MODULE_ENABLED
 extern I2C_HandleTypeDef  hi2c1;    /* GNSS compass  */
 extern I2C_HandleTypeDef  hi2c2;    /* MMC5983MA     */
+#endif
+#ifdef HAL_UART_MODULE_ENABLED
 extern UART_HandleTypeDef huart3;   /* console (ST-LINK VCP) */
 extern UART_HandleTypeDef huart4;   /* GNSS     */
 extern UART_HandleTypeDef huart5;   /* XR1 / CRSF */
 extern UART_HandleTypeDef huart7;   /* 3901-L0X */
+#endif
+#ifdef HAL_TIM_MODULE_ENABLED
 extern TIM_HandleTypeDef  htim2;    /* ESC1 */
 extern TIM_HandleTypeDef  htim3;    /* ESC2 */
 extern TIM_HandleTypeDef  htim4;    /* ESC3 */
 extern TIM_HandleTypeDef  htim5;    /* ESC4 */
+#endif
 
 /* ---- Which handle each part uses ---- */
 #define BOARD_IMU_SPI          (&hspi1)

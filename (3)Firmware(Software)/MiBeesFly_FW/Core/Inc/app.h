@@ -10,7 +10,7 @@
 #include "bringup.h"
 
 /* Which bring-up test to run (see bringup.h for the list). */
-#define BRINGUP_TEST   BRINGUP_I2C_SCAN
+#define BRINGUP_TEST   BRINGUP_IMU
 
 void app_init(void);
 void app_loop(void);

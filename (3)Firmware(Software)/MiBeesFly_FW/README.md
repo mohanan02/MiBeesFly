@@ -27,22 +27,33 @@ Core/{Inc,Src}/app          app_init() / app_loop(), called from main.c
 
 ## Using it
 
-1. Make the CubeMX changes listed in the guide (SPI 8-bit data size and
-   speeds, barometer CS on PF3, UART RX DMA in circular mode, USART3 on
-   PD8/PD9, HSI clock at 96 MHz). Remove JP6 and JP7 on the Nucleo.
+You can test one part at a time. Only the code for the test you pick is
+built, so your CubeMX project only needs that test's peripherals plus USART3
+for the console. The table at the top of `Core/Inc/bringup.h` lists what each
+test needs.
+
+1. In CubeMX switch on USART3 (PD8/PD9, 115200) and the peripherals for the
+   first test. For the IMU that is SPI1 (PA5, PA6, PA7, 8-bit data, at most
+   10 Mbit/s) and PD14 as an output that starts high. Remove JP6 and JP7 on
+   the Nucleo.
 2. Copy `Core/Inc/*.h` and `Core/Src/*.c` into the same folders of your
-   CubeIDE project.
+   CubeIDE project. Driver files for parts you have not switched on yet can
+   stay: the build leaves out code that nothing calls.
 3. In `main.c` add `#include "app.h"`, call `app_init();` in
    `USER CODE BEGIN 2` and `app_loop();` in `USER CODE BEGIN 3`.
 4. Tick "Use float with printf from newlib-nano" in the project's MCU settings.
-5. Pick a test with `BRINGUP_TEST` in `app.h`, build, flash, and open the
-   ST-LINK COM port at 115200 baud.
+5. Pick a test with `BRINGUP_TEST` in `app.h` (it starts on `BRINGUP_IMU`),
+   build, flash, and open the ST-LINK COM port at 115200 baud.
+6. For the next test, switch on its peripherals in CubeMX, regenerate, change
+   `BRINGUP_TEST`, and build again.
 
-Test order: I2C scan, IMU, attitude, barometer, carrier compass, GNSS compass,
+Test order: IMU, attitude, I2C scan, barometer, carrier compass, GNSS compass,
 GNSS, flow, radio (ESCs disconnected), SD card, then all together.
 
 ## Status
 
-Compiles and links against the STM32F7 HAL with arm-none-eabi-gcc. The CRSF,
+Every test compiles and links against the STM32F7 HAL with arm-none-eabi-gcc,
+both in a project with every peripheral switched on and in one with only the
+peripherals that test needs. The CRSF,
 MSP and NMEA parsers, the attitude filter and the barometer compensation maths
 were checked with host-side tests. **None of it has run on the hardware yet.**

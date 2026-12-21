@@ -16,6 +16,10 @@
 #include <math.h>
 #include <string.h>
 
+/* Built only when SPI is switched on in CubeMX, so a project that does not
+ * use this part yet still compiles. */
+#ifdef HAL_SPI_MODULE_ENABLED
+
 #define REG_CHIP_ID    0x00u
 #define REG_ERR        0x02u
 #define REG_STATUS     0x03u
@@ -192,3 +196,5 @@ uint8_t bmp390_last_chip_id(void)
 {
     return s_chip_id;
 }
+
+#endif /* HAL_SPI_MODULE_ENABLED */

@@ -18,7 +18,7 @@ void app_init(void)
     printf("SYSCLK %lu Hz, HCLK %lu Hz\r\n",
            (unsigned long)HAL_RCC_GetSysClockFreq(), (unsigned long)HAL_RCC_GetHCLKFreq());
 
-    bringup_init(BRINGUP_TEST);
+    bringup_init();
 }
 
 void app_loop(void)

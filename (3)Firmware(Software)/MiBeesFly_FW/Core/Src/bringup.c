@@ -2,41 +2,63 @@
  * bringup.c - the sensor tests. Pick one with BRINGUP_TEST in app.h.
  *
  * Pattern of every test:
- *   init:  start ONLY the part under test, print OK/FAIL and the chip ID
- *   loop:  read it as fast as it produces data, print 10 times per second
+ *   test_init():  start ONLY the part under test, print OK/FAIL and the chip ID
+ *   test_loop():  read it as fast as it produces data, print 10 times per second
+ *
+ * Each test is one #if block below. Only the block for the chosen test is
+ * compiled, so the project only needs that test's peripherals (see bringup.h).
  */
 #include "bringup.h"
+#include "app.h"
 #include "board.h"
 #include "console.h"
 #include "timing.h"
-#include "bmi323.h"
-#include "bmp390.h"
-#include "mmc5983ma.h"
-#include "gps_compass.h"
-#include "gnss.h"
-#include "crsf.h"
-#include "flow3901.h"
-#include "sd_spi.h"
-#include "attitude.h"
 #include <math.h>
+#include <stdbool.h>
+#include <stdint.h>
+
+#ifndef BRINGUP_TEST
+#error "BRINGUP_TEST is not set: define it in app.h"
+#endif
+
+#define RUN(t)   (BRINGUP_TEST == (t))
+
+#if RUN(BRINGUP_IMU) || RUN(BRINGUP_ATTITUDE) || RUN(BRINGUP_ALL)
+#include "bmi323.h"
+#endif
+#if RUN(BRINGUP_ATTITUDE)
+#include "attitude.h"
+#endif
+#if RUN(BRINGUP_BARO) || RUN(BRINGUP_ALL)
+#include "bmp390.h"
+#endif
+#if RUN(BRINGUP_MAG) || RUN(BRINGUP_ALL)
+#include "mmc5983ma.h"
+#endif
+#if RUN(BRINGUP_GPS_COMPASS) || RUN(BRINGUP_ALL)
+#include "gps_compass.h"
+#endif
+#if RUN(BRINGUP_GNSS) || RUN(BRINGUP_ALL)
+#include "gnss.h"
+#endif
+#if RUN(BRINGUP_FLOW) || RUN(BRINGUP_ALL)
+#include "flow3901.h"
+#endif
+#if RUN(BRINGUP_RADIO) || RUN(BRINGUP_ALL)
+#include "crsf.h"
+#endif
+#if RUN(BRINGUP_SD) || RUN(BRINGUP_ALL)
+#include "sd_spi.h"
+#endif
 
 #define RAD_TO_DEG   57.29577951f
 #define PRINT_MS     100u           /* print every 100 ms = 10 Hz */
 
-static bringup_test_t s_test;
 static uint32_t s_last_print_ms;
 static bool s_ok;                   /* did init succeed? */
 
-/* Shared state for the tests */
-static bmi323_sample_t s_imu;
-static attitude_t s_att;
-static uint32_t s_last_loop_us;
-static uint32_t s_loop_count;
-static uint32_t s_max_loop_us;
-static float s_p0;                  /* pressure at start-up, for relative height */
-
 /* True once every 'period_ms' milliseconds. */
-static bool every_ms(uint32_t period_ms)
+static inline bool every_ms(uint32_t period_ms)
 {
     uint32_t now = HAL_GetTick();
     if (now - s_last_print_ms >= period_ms) {
@@ -46,18 +68,30 @@ static bool every_ms(uint32_t period_ms)
     return false;
 }
 
-static bool time_to_print(void)
+static inline bool time_to_print(void)
 {
     return every_ms(PRINT_MS);
 }
 
-static const char *ok_text(bool ok)
+static inline const char *ok_text(bool ok)
 {
     return ok ? "OK" : "FAIL";
 }
 
+/* Compass print, shared by the two compass tests. */
+static inline void print_mag(const char *name, float x, float y, float z)
+{
+    float strength = sqrtf(x * x + y * y + z * z);
+    /* Heading is only right when the board is level. 0 = magnetic north. */
+    float heading = atan2f(-y, x) * RAD_TO_DEG;
+    if (heading < 0.0f) heading += 360.0f;
+    printf("%s %7.3f %7.3f %7.3f gauss |%5.3f|  level heading %5.1f deg\r\n",
+           name, x, y, z, strength, heading);
+}
+
+#if RUN(BRINGUP_I2C_SCAN)
 /* ------------------------------------------------------------------ */
-/* I2C scan                                                            */
+/* I2C scan: needs I2C1 and I2C2                                       */
 /* ------------------------------------------------------------------ */
 static void scan_bus(I2C_HandleTypeDef *bus, const char *name)
 {
@@ -79,99 +113,33 @@ static void i2c_scan_once(void)
     scan_bus(BOARD_MAG_I2C,     "  I2C2 (MMC5983MA: expect 0x30)");
 }
 
-/* ------------------------------------------------------------------ */
-/* init                                                                */
-/* ------------------------------------------------------------------ */
-void bringup_init(bringup_test_t test)
+static void test_init(void)
 {
-    s_test = test;
-    s_last_print_ms = HAL_GetTick();
+    s_ok = true;
+    i2c_scan_once();
+}
 
-    switch (test) {
-    case BRINGUP_I2C_SCAN:
+static void test_loop(void)
+{
+    if (every_ms(3000u)) {   /* rescan every 3 s */
         i2c_scan_once();
-        break;
-
-    case BRINGUP_IMU:
-    case BRINGUP_ATTITUDE:
-        s_ok = bmi323_init();
-        printf("BMI323 init %s, chip id 0x%02X (expect 0x43), ERR_REG 0x%04X\r\n",
-               ok_text(s_ok), bmi323_last_chip_id(), bmi323_error_reg());
-        if (s_ok && test == BRINGUP_ATTITUDE) {
-            HAL_Delay(20);
-            bmi323_read(&s_imu);
-            attitude_init(&s_att, s_imu.ax, s_imu.ay, s_imu.az);
-            s_last_loop_us = timing_micros();
-        }
-        break;
-
-    case BRINGUP_BARO: {
-        s_ok = bmp390_init();
-        printf("BMP390 init %s, chip id 0x%02X (expect 0x60)\r\n", ok_text(s_ok), bmp390_last_chip_id());
-        bmp390_sample_t b;
-        HAL_Delay(100);
-        s_p0 = (s_ok && bmp390_read(&b)) ? b.pressure_pa : 101325.0f;
-        break;
-    }
-
-    case BRINGUP_MAG:
-        s_ok = mmc5983ma_init();
-        printf("MMC5983MA init %s, product id 0x%02X (expect 0x30)\r\n", ok_text(s_ok), mmc5983ma_last_product_id());
-        break;
-
-    case BRINGUP_GPS_COMPASS:
-        s_ok = gps_compass_init() != GPS_COMPASS_NONE;
-        printf("GNSS compass: %s at 0x%02X\r\n", gps_compass_name(), gps_compass_address());
-        break;
-
-    case BRINGUP_GNSS:
-        s_ok = gnss_init();
-        printf("GNSS UART4 DMA start %s (38400 baud, NMEA). Go outside for a fix.\r\n", ok_text(s_ok));
-        break;
-
-    case BRINGUP_FLOW:
-        s_ok = flow3901_init();
-        printf("3901-L0X UART7 DMA start %s (115200 baud, MSP v2)\r\n", ok_text(s_ok));
-        break;
-
-    case BRINGUP_RADIO:
-        s_ok = crsf_init();
-        printf("CRSF UART5 DMA start %s (420000 baud). ESCs disconnected!\r\n", ok_text(s_ok));
-        break;
-
-    case BRINGUP_SD: {
-        s_ok = sd_spi_init();
-        printf("SD init %s, type %d (3 = SDHC), %lu sectors = %lu MB\r\n", ok_text(s_ok),
-               (int)sd_spi_card_type(), (unsigned long)sd_spi_sector_count(),
-               (unsigned long)(sd_spi_sector_count() / 2048u));
-        if (s_ok) {
-            static uint8_t sector[512];
-            bool rd = sd_spi_read(sector, 0, 1);
-            printf("Read sector 0 %s, last two bytes 0x%02X 0x%02X (expect 0x55 0xAA)\r\n",
-                   ok_text(rd), sector[510], sector[511]);
-        }
-        break;
-    }
-
-    case BRINGUP_ALL:
-        printf("BMI323    %s\r\n", ok_text(bmi323_init()));
-        printf("BMP390    %s\r\n", ok_text(bmp390_init()));
-        printf("MMC5983MA %s\r\n", ok_text(mmc5983ma_init()));
-        gps_compass_init();
-        printf("GPS mag   %s\r\n", gps_compass_name());
-        printf("GNSS      %s\r\n", ok_text(gnss_init()));
-        printf("Flow      %s\r\n", ok_text(flow3901_init()));
-        printf("Radio     %s\r\n", ok_text(crsf_init()));
-        printf("SD        %s\r\n", ok_text(sd_spi_init()));
-        s_ok = true;
-        break;
     }
 }
 
+#elif RUN(BRINGUP_IMU)
 /* ------------------------------------------------------------------ */
-/* loop                                                                */
+/* IMU: needs SPI1 and PD14                                            */
 /* ------------------------------------------------------------------ */
-static void loop_imu(void)
+static bmi323_sample_t s_imu;
+
+static void test_init(void)
+{
+    s_ok = bmi323_init();
+    printf("BMI323 init %s, chip id 0x%02X (expect 0x43), ERR_REG 0x%04X (expect 0x0000)\r\n",
+           ok_text(s_ok), bmi323_last_chip_id(), bmi323_error_reg());
+}
+
+static void test_loop(void)
 {
     if (!s_ok || !time_to_print()) {
         return;
@@ -186,7 +154,30 @@ static void loop_imu(void)
            s_imu.gx * RAD_TO_DEG, s_imu.gy * RAD_TO_DEG, s_imu.gz * RAD_TO_DEG, s_imu.temp_c);
 }
 
-static void loop_attitude(void)
+#elif RUN(BRINGUP_ATTITUDE)
+/* ------------------------------------------------------------------ */
+/* Attitude: IMU + Mahony filter at 1 kHz. Needs SPI1 and PD14         */
+/* ------------------------------------------------------------------ */
+static bmi323_sample_t s_imu;
+static attitude_t s_att;
+static uint32_t s_last_loop_us;
+static uint32_t s_loop_count;
+static uint32_t s_max_loop_us;
+
+static void test_init(void)
+{
+    s_ok = bmi323_init();
+    printf("BMI323 init %s, chip id 0x%02X (expect 0x43), ERR_REG 0x%04X (expect 0x0000)\r\n",
+           ok_text(s_ok), bmi323_last_chip_id(), bmi323_error_reg());
+    if (s_ok) {
+        HAL_Delay(20);
+        bmi323_read(&s_imu);
+        attitude_init(&s_att, s_imu.ax, s_imu.ay, s_imu.az);
+        s_last_loop_us = timing_micros();
+    }
+}
+
+static void test_loop(void)
 {
     if (!s_ok) {
         return;
@@ -219,7 +210,22 @@ static void loop_attitude(void)
     }
 }
 
-static void loop_baro(void)
+#elif RUN(BRINGUP_BARO)
+/* ------------------------------------------------------------------ */
+/* Barometer: needs SPI2 and PF3                                       */
+/* ------------------------------------------------------------------ */
+static float s_p0;                  /* pressure at start-up, for relative height */
+
+static void test_init(void)
+{
+    bmp390_sample_t b;
+    s_ok = bmp390_init();
+    printf("BMP390 init %s, chip id 0x%02X (expect 0x60)\r\n", ok_text(s_ok), bmp390_last_chip_id());
+    HAL_Delay(100);
+    s_p0 = (s_ok && bmp390_read(&b)) ? b.pressure_pa : 101325.0f;
+}
+
+static void test_loop(void)
 {
     bmp390_sample_t b;
     if (!s_ok || !time_to_print()) {
@@ -233,17 +239,17 @@ static void loop_baro(void)
     }
 }
 
-static void print_mag(const char *name, float x, float y, float z)
+#elif RUN(BRINGUP_MAG)
+/* ------------------------------------------------------------------ */
+/* Carrier compass MMC5983MA: needs I2C2                               */
+/* ------------------------------------------------------------------ */
+static void test_init(void)
 {
-    float strength = sqrtf(x * x + y * y + z * z);
-    /* Heading is only right when the board is level. 0 = magnetic north. */
-    float heading = atan2f(-y, x) * RAD_TO_DEG;
-    if (heading < 0.0f) heading += 360.0f;
-    printf("%s %7.3f %7.3f %7.3f gauss |%5.3f|  level heading %5.1f deg\r\n",
-           name, x, y, z, strength, heading);
+    s_ok = mmc5983ma_init();
+    printf("MMC5983MA init %s, product id 0x%02X (expect 0x30)\r\n", ok_text(s_ok), mmc5983ma_last_product_id());
 }
 
-static void loop_mag(void)
+static void test_loop(void)
 {
     static mmc5983ma_sample_t m;
     static bool have;
@@ -258,7 +264,17 @@ static void loop_mag(void)
     }
 }
 
-static void loop_gps_compass(void)
+#elif RUN(BRINGUP_GPS_COMPASS)
+/* ------------------------------------------------------------------ */
+/* Compass inside the GNSS module: needs I2C1                          */
+/* ------------------------------------------------------------------ */
+static void test_init(void)
+{
+    s_ok = gps_compass_init() != GPS_COMPASS_NONE;
+    printf("GNSS compass: %s at 0x%02X\r\n", gps_compass_name(), gps_compass_address());
+}
+
+static void test_loop(void)
 {
     static gps_compass_sample_t m;
     static bool have;
@@ -273,7 +289,17 @@ static void loop_gps_compass(void)
     }
 }
 
-static void loop_gnss(void)
+#elif RUN(BRINGUP_GNSS)
+/* ------------------------------------------------------------------ */
+/* GNSS receiver: needs UART4 with circular DMA on RX                  */
+/* ------------------------------------------------------------------ */
+static void test_init(void)
+{
+    s_ok = gnss_init();
+    printf("GNSS UART4 DMA start %s (38400 baud, NMEA). Go outside for a fix.\r\n", ok_text(s_ok));
+}
+
+static void test_loop(void)
 {
     gnss_update();
     if (!every_ms(1000u)) {
@@ -287,7 +313,17 @@ static void loop_gnss(void)
            (unsigned long)g->sentences_ok, (unsigned long)g->sentences_bad, (unsigned long)g->bytes);
 }
 
-static void loop_flow(void)
+#elif RUN(BRINGUP_FLOW)
+/* ------------------------------------------------------------------ */
+/* Optical flow + range: needs UART7 with circular DMA on RX           */
+/* ------------------------------------------------------------------ */
+static void test_init(void)
+{
+    s_ok = flow3901_init();
+    printf("3901-L0X UART7 DMA start %s (115200 baud, MSP v2)\r\n", ok_text(s_ok));
+}
+
+static void test_loop(void)
 {
     flow3901_update();
     if (!time_to_print()) {
@@ -300,7 +336,17 @@ static void loop_flow(void)
            (unsigned long)f->crc_errors, (unsigned long)f->bytes);
 }
 
-static void loop_radio(void)
+#elif RUN(BRINGUP_RADIO)
+/* ------------------------------------------------------------------ */
+/* Radio receiver: needs UART5 with circular DMA on RX                 */
+/* ------------------------------------------------------------------ */
+static void test_init(void)
+{
+    s_ok = crsf_init();
+    printf("CRSF UART5 DMA start %s (420000 baud). ESCs disconnected!\r\n", ok_text(s_ok));
+}
+
+static void test_loop(void)
 {
     crsf_update();
     if (!time_to_print()) {
@@ -314,7 +360,50 @@ static void loop_radio(void)
            (unsigned long)r->rc_frames, (unsigned long)r->crc_errors);
 }
 
-static void loop_all(void)
+#elif RUN(BRINGUP_SD)
+/* ------------------------------------------------------------------ */
+/* microSD: needs SPI4 and PE4. One-shot test.                         */
+/* ------------------------------------------------------------------ */
+static void test_init(void)
+{
+    s_ok = sd_spi_init();
+    printf("SD init %s, type %d (3 = SDHC), %lu sectors = %lu MB\r\n", ok_text(s_ok),
+           (int)sd_spi_card_type(), (unsigned long)sd_spi_sector_count(),
+           (unsigned long)(sd_spi_sector_count() / 2048u));
+    if (s_ok) {
+        static uint8_t sector[512];
+        bool rd = sd_spi_read(sector, 0, 1);
+        printf("Read sector 0 %s, last two bytes 0x%02X 0x%02X (expect 0x55 0xAA)\r\n",
+               ok_text(rd), sector[510], sector[511]);
+    }
+}
+
+static void test_loop(void)
+{
+    /* one-shot test, nothing to repeat */
+}
+
+#elif RUN(BRINGUP_ALL)
+/* ------------------------------------------------------------------ */
+/* Everything at once: needs every peripheral                          */
+/* ------------------------------------------------------------------ */
+static bmi323_sample_t s_imu;
+
+static void test_init(void)
+{
+    printf("BMI323    %s\r\n", ok_text(bmi323_init()));
+    printf("BMP390    %s\r\n", ok_text(bmp390_init()));
+    printf("MMC5983MA %s\r\n", ok_text(mmc5983ma_init()));
+    gps_compass_init();
+    printf("GPS mag   %s\r\n", gps_compass_name());
+    printf("GNSS      %s\r\n", ok_text(gnss_init()));
+    printf("Flow      %s\r\n", ok_text(flow3901_init()));
+    printf("Radio     %s\r\n", ok_text(crsf_init()));
+    printf("SD        %s\r\n", ok_text(sd_spi_init()));
+    s_ok = true;
+}
+
+static void test_loop(void)
 {
     static bmp390_sample_t b;
     static mmc5983ma_sample_t m;
@@ -342,23 +431,20 @@ static void loop_all(void)
            crsf_failsafe() ? "LOST" : "ok  ", r->ch_us[2]);
 }
 
+#else
+#error "BRINGUP_TEST in app.h is not one of the tests listed in bringup.h"
+#endif
+
+/* ------------------------------------------------------------------ */
+/* Called from app.c                                                   */
+/* ------------------------------------------------------------------ */
+void bringup_init(void)
+{
+    s_last_print_ms = HAL_GetTick();
+    test_init();
+}
+
 void bringup_loop(void)
 {
-    switch (s_test) {
-    case BRINGUP_I2C_SCAN:
-        if (every_ms(3000u)) {   /* rescan every 3 s */
-            i2c_scan_once();
-        }
-        break;
-    case BRINGUP_IMU:          loop_imu();         break;
-    case BRINGUP_ATTITUDE:     loop_attitude();    break;
-    case BRINGUP_BARO:         loop_baro();        break;
-    case BRINGUP_MAG:          loop_mag();         break;
-    case BRINGUP_GPS_COMPASS:  loop_gps_compass(); break;
-    case BRINGUP_GNSS:         loop_gnss();        break;
-    case BRINGUP_FLOW:         loop_flow();        break;
-    case BRINGUP_RADIO:        loop_radio();       break;
-    case BRINGUP_SD:           /* one-shot test, nothing to repeat */ break;
-    case BRINGUP_ALL:          loop_all();         break;
-    }
+    test_loop();
 }

@@ -4,6 +4,10 @@
 #include "motors.h"
 #include "board.h"
 
+/* Built only when a timer is switched on in CubeMX, so a project that does not
+ * use this part yet still compiles. */
+#ifdef HAL_TIM_MODULE_ENABLED
+
 typedef struct {
     TIM_HandleTypeDef *tim;
     uint32_t channel;
@@ -40,3 +44,5 @@ void motors_stop_all(void)
         __HAL_TIM_SET_COMPARE(s_out[i].tim, s_out[i].channel, MOTOR_US_STOP);
     }
 }
+
+#endif /* HAL_TIM_MODULE_ENABLED */

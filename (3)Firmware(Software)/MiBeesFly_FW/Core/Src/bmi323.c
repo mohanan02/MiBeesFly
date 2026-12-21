@@ -14,6 +14,10 @@
 #include "timing.h"
 #include <string.h>
 
+/* Built only when SPI is switched on in CubeMX, so a project that does not
+ * use this part yet still compiles. */
+#ifdef HAL_SPI_MODULE_ENABLED
+
 /* ---- Registers ---- */
 #define REG_CHIP_ID     0x00u
 #define REG_ERR         0x01u
@@ -161,3 +165,5 @@ uint16_t bmi323_error_reg(void)
     (void)read_regs(REG_ERR, &v, 1);
     return v;
 }
+
+#endif /* HAL_SPI_MODULE_ENABLED */

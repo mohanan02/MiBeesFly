@@ -14,6 +14,10 @@
 #include "gps_compass.h"
 #include "board.h"
 
+/* Built only when I2C is switched on in CubeMX, so a project that does not
+ * use this part yet still compiles. */
+#ifdef HAL_I2C_MODULE_ENABLED
+
 static gps_compass_type_t s_type = GPS_COMPASS_NONE;
 static uint16_t s_addr8;   /* address shifted for HAL */
 
@@ -129,3 +133,5 @@ uint8_t gps_compass_address(void)
 {
     return (s_type == GPS_COMPASS_NONE) ? 0u : (uint8_t)(s_addr8 >> 1);
 }
+
+#endif /* HAL_I2C_MODULE_ENABLED */

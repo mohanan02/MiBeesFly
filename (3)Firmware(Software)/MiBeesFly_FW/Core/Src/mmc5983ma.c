@@ -12,6 +12,10 @@
 #include "mmc5983ma.h"
 #include "board.h"
 
+/* Built only when I2C is switched on in CubeMX, so a project that does not
+ * use this part yet still compiles. */
+#ifdef HAL_I2C_MODULE_ENABLED
+
 #define I2C_ADDR       (0x30u << 1)   /* HAL wants the 7-bit address shifted left */
 
 #define REG_XOUT0      0x00u
@@ -96,3 +100,5 @@ uint8_t mmc5983ma_last_product_id(void)
 {
     return s_product_id;
 }
+
+#endif /* HAL_I2C_MODULE_ENABLED */

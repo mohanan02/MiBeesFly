@@ -16,6 +16,10 @@
 #include "board.h"
 #include <string.h>
 
+/* Built only when SPI is switched on in CubeMX, so a project that does not
+ * use this part yet still compiles. */
+#ifdef HAL_SPI_MODULE_ENABLED
+
 #define CMD0    0u    /* GO_IDLE_STATE */
 #define CMD8    8u    /* SEND_IF_COND */
 #define CMD9    9u    /* SEND_CSD */
@@ -279,3 +283,5 @@ bool sd_spi_write(const uint8_t *buf, uint32_t sector, uint32_t count)
     }
     return true;
 }
+
+#endif /* HAL_SPI_MODULE_ENABLED */
