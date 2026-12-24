@@ -1,93 +1,51 @@
-# Notes for Coding (C)
+## 1. Understanding of `Struct`
+- Struct is a way to put all the variable together that belong to the same group
 
-## Contents
-
-1. [`struct`](#1-struct)
-2. [`typedef`](#2-typedef)
-3. [Putting them together: `typedef struct`](#3-putting-them-together-typedef-struct)
-
----
-
-## 1. `struct`
-
-A **`struct`** groups variables that belong together under one name.
-
-### Defining the shape
-
-This describes a point in space with an `x` and a `y` value. It is only a **blueprint**: no
-variable exists yet.
-
+For Example: This code is definfining a point in the space with x and y value but it has not been assign to a variable yet!
 ```c
-struct point
+struct point 
 {
     float x;
     float y;
 };
 ```
+So if I write
 
-### Creating a variable
+`struct point p;`
 
-```c
-struct point p;
-```
+- That mean this x,y variables are assign to the 'p'
+- Which mean p is an actual variable with two  component inside such as x and y
 
-- `p` is now a real variable.
-- It holds two components inside it: `p.x` and `p.y`.
-
-### Using the components
-
-Use the dot `.` to reach each component:
-
+So then I can assign values to the p variables
 ```c
 p.x = 3.0f;
 p.y = 4.0f;
 printf("%.1f %.1f\r\n", p.x, p.y);   // prints: 3.0 4.0
 ```
+But everytime I will have to write `struct point a` to assign the component to `a`, for this reason `typedef` exist.
 
-> [!NOTE]
-> Every time I make a new point I have to write the full `struct point a;`.
-> That repetition is the reason `typedef` exists.
+## 2. Understanding `typedef`
+- `typedef` gives a nickname to an existing name 
+The pattern is that
 
----
-
-## 2. `typedef`
-
-**`typedef`** gives a nickname to a type that already exists.
-
-### Pattern
+`typedef  <existing type>  <nickname>;`
 
 ```c
-typedef  <existing type>  <nickname>;
-```
-
-### Example
-
-```c
+//For Example :
 typedef float meters;
-
 meters height = 1.75f;   // exactly the same as: float height = 1.75f;
 ```
+- So which mean I can write `meters` instead of `float` all the time
 
-- I can now write `meters` anywhere I would have written `float`.
-- The compiler treats them as the same type; the nickname just makes the meaning clearer.
-
----
-
-## 3. Putting them together: `typedef struct`
-
-Combine both so the `struct` keyword is no longer needed:
-
+## 3. Puting both of this to use
 ```c
-typedef struct
-{
+typedef struct point {   // ← typedef  +  the existing type (the whole struct)...
     float x;
     float y;
-} point_t;
-
-point_t a;          // no "struct" keyword needed
-a.x = 3.0f;
-a.y = 4.0f;
+} point_t;               // ← ...followed by the nickname
 ```
 
-> [!TIP]
-> The `_t` ending is a common C habit for marking a name as a type.
+`point_t` is the nickname variable then I can assign value this nickname such as
+```c
+point_t b = 1.0f;
+```
