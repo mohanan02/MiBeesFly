@@ -1,0 +1,7 @@
+{
+    "cmake.sourceDirectory": "C:/Users/hanan/Documents/GitHub/MiBeesFly/(3)Firmware(Software)/MiBeesFly_ProgramTesting/Testing2",
+    "cmake.cmakePath": "cube-cmake",
+    "cmake.configureArgs": [
+        "-DCMAKE_COMMAND=cube-cmake"
+    ]
+}
