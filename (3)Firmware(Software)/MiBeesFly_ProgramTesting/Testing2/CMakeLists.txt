@@ -47,6 +47,7 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     # Add user sources here
     Core/Src/console.c
     Core/Src/app.c
+    Core/Src/bmi323.c
 )
 
 # Add include paths
