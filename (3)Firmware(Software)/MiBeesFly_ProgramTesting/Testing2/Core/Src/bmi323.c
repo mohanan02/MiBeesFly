@@ -10,6 +10,7 @@ static void write_reg(uint8_t reg, uint16_t value)
     HAL_GPIO_WritePin(BOARD_IMU_CS_PORT, BOARD_IMU_CS_PIN, GPIO_PIN_SET);
 }
 
+
 bool bmi323_init(void)
 {
     HAL_Delay(5);        // give the IMU time to power up
@@ -34,6 +35,7 @@ bool bmi323_init(void)
     return true;
 }
 
+
 uint8_t bmi323_read_id(void)
 {
     uint8_t tx[4] = {0x00 | 0x80, 0, 0, 0};
@@ -54,6 +56,7 @@ uint8_t bmi323_read_id(void)
 
     return rx[2];   // bytes 0 and 1 are ignored, byte 2 is the ID
 }
+
 
 void bmi323_read_accel(accel_raw_t *out)
 {
